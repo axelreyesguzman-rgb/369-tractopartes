@@ -1,0 +1,2337 @@
+<!DOCTYPE html>
+<html lang="es-MX" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>369 Tractopartes | Atención y Servicio, Tu Nueva Imagen · San Marcos Jilotzingo</title>
+  <meta name="description" content="III VI IX Tractopartes, S.A. de C.V. Refacciones importadas de EE.UU. y mostrador OEM en San Marcos Jilotzingo, Edo. Méx. 291+ unidades mayores: cabinas, motores, diferenciales, cortes con pedimento, frenos y suspensión." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/three@0.160.0/build/three.min.js"></script>
+  <style>
+    :root {
+      --bg-pure: #FFFFFF;
+      --bg-ivory: #FAF8F3;
+      --bg-champagne: #F3EDE0;
+      --border-warm: #E5DEC9;
+      --gold-light: #E5C158;
+      --gold-primary: #D4AF37;
+      --gold-deep: #9E7A14;
+      --ink-dark: #14171C;
+      --ink-body: #3A404A;
+      --ink-muted: #6E7683;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      background-color: var(--bg-pure);
+      color: var(--ink-dark);
+      font-family: "Inter", system-ui, -apple-system, sans-serif;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .font-display { font-family: "Cinzel", Georgia, serif; }
+    .font-mono-tech { font-family: "JetBrains Mono", ui-monospace, monospace; }
+
+    .luxury-grid {
+      background-color: #FFFFFF;
+      background-image:
+        radial-gradient(circle at 76% 36%, rgba(212, 175, 55, 0.16) 0%, transparent 54%),
+        linear-gradient(to right, rgba(212, 175, 55, 0.09) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(212, 175, 55, 0.09) 1px, transparent 1px);
+      background-size: 100% 100%, 56px 56px, 56px 56px;
+    }
+
+    .btn-gold {
+      background: linear-gradient(135deg, #E2C153 0%, #C59B27 55%, #A47C12 100%);
+      color: #FFFFFF;
+      box-shadow: 0 8px 24px -6px rgba(197, 155, 39, 0.45);
+      transition: all 0.22s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .btn-gold:hover {
+      background: linear-gradient(135deg, #EAD06B 0%, #CFA52E 55%, #B38918 100%);
+      transform: translateY(-1px);
+      box-shadow: 0 12px 28px -6px rgba(197, 155, 39, 0.6);
+    }
+    .btn-gold:active { transform: translateY(0) scale(0.98); }
+
+    .gold-text-gradient {
+      background: linear-gradient(135deg, #9A7510 0%, #D4AF37 50%, #87650B 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .card-luxury {
+      background: #FFFFFF;
+      border: 1px solid var(--border-warm);
+      box-shadow: 0 10px 30px -12px rgba(20, 23, 28, 0.06);
+      transition: transform 0.24s ease, box-shadow 0.24s ease, border-color 0.24s ease;
+    }
+    .card-luxury:hover {
+      transform: translateY(-3px);
+      border-color: #D4AF37;
+      box-shadow: 0 18px 38px -12px rgba(197, 155, 39, 0.19);
+    }
+
+    @keyframes goldPulse {
+      0% { box-shadow: 0 0 0 0 rgba(212, 175, 55, 0.65); }
+      70% { box-shadow: 0 0 0 11px rgba(212, 175, 55, 0); }
+      100% { box-shadow: 0 0 0 0 rgba(212, 175, 55, 0); }
+    }
+    .hotspot-pin { animation: goldPulse 2.2s infinite; }
+
+    @keyframes tickerMove {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+    .marquee-track {
+      display: flex;
+      width: max-content;
+      animation: tickerMove 34s linear infinite;
+    }
+    .marquee-track:hover { animation-play-state: paused; }
+
+    details > summary { list-style: none; }
+    details > summary::-webkit-details-marker { display: none; }
+
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+    /* Allow smooth vertical page scrolling on touch screens while supporting horizontal 3D spin */
+    #hero-3d-canvas, #tour-3d-canvas { touch-action: pan-y; }
+
+    ::-webkit-scrollbar { width: 7px; height: 7px; }
+    ::-webkit-scrollbar-track { background: #FAF8F3; }
+    ::-webkit-scrollbar-thumb { background: #D9CEB2; border-radius: 4px; }
+    ::-webkit-scrollbar-thumb:hover { background: #C59B27; }
+  </style>
+</head>
+<body class="selection:bg-[#D4AF37]/25 selection:text-[#14171C]">
+
+  <!-- TOP UTILITY BAR (REAL VERIFIED DATA FROM 369TRACTOPARTES.COM + GOOGLE MAPS) -->
+  <div class="bg-[#FAF8F3] border-b border-[#E5DEC9] text-[10px] sm:text-[11px] font-mono-tech text-[#5A6270]">
+    <div class="max-w-7xl mx-auto px-3.5 sm:px-6 py-1.5 sm:py-2 flex items-center justify-between gap-2">
+      <div class="flex items-center gap-2.5 min-w-0">
+        <span class="inline-flex items-center gap-1 px-2 py-0.5 bg-[#D4AF37]/15 border border-[#D4AF37]/45 text-[#8F6C0D] font-bold shrink-0">
+          ★ 4.8 MAPS <span class="hidden xs:inline">(18)</span>
+        </span>
+        <span class="hidden md:inline text-[#5A6270] truncate">
+          IMPORTACIÓN DIRECTA EE.UU. · <strong>291+ UNIDADES EN PATIO</strong> · SAN MARCOS JILOTZINGO
+        </span>
+      </div>
+      <div class="flex items-center gap-3 shrink-0">
+        <span class="hidden sm:inline-flex items-center gap-1.5 font-semibold text-emerald-700">
+          <span class="w-1.5 h-1.5 rounded-full bg-emerald-600"></span>
+          Lun–Vie 8:30–18:00 | Sáb 8:30–14:00
+        </span>
+        <a href="tel:+525569089177" class="font-bold text-[#14171C] hover:text-[#9E7A14] transition-colors">
+          Tel: 55 6908 9177
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- STICKY HEADER WITH VERBATIM OFFICIAL 369TRACTOPARTES.COM SVG LOGO + MOBILE DRAWER -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-[#E5DEC9] shadow-xs">
+    <div class="max-w-7xl mx-auto px-3.5 sm:px-6 h-16 sm:h-20 flex items-center justify-between gap-2 sm:gap-4">
+      <a href="#" class="flex items-center gap-2.5 sm:gap-3.5 group min-w-0">
+        <!-- Verbatim Official Vector Logo from https://369tractopartes.com -->
+        <div class="w-10 h-10 sm:w-13 sm:h-12 flex items-center justify-center p-0.5 shrink-0">
+          <svg viewBox="46 56 408 344" class="h-9 sm:h-11 w-auto" xmlns="http://www.w3.org/2000/svg" aria-label="369 Tractopartes Logo Oficial">
+            <defs>
+              <linearGradient id="hdr369Grad" gradientUnits="userSpaceOnUse" x1="60" y1="60" x2="440" y2="400">
+                <stop offset="0" stop-color="#8F6C0D"></stop>
+                <stop offset="0.32" stop-color="#E2C153"></stop>
+                <stop offset="0.55" stop-color="#C59B27"></stop>
+                <stop offset="0.82" stop-color="#DFBD4B"></stop>
+                <stop offset="1" stop-color="#8C690B"></stop>
+              </linearGradient>
+              <mask id="hdr369Mask" maskUnits="userSpaceOnUse" x="180" y="194" width="140" height="140">
+                <circle cx="250" cy="264" r="65" fill="#fff"></circle>
+                <g fill="none" stroke="#000" stroke-width="13.5" stroke-linecap="butt">
+                  <path d="M283.5 267 244 335.5M246.5 255 283.5 191"></path>
+                  <circle cx="265" cy="261" r="19"></circle>
+                  <path d="M216 243A13 12 0 1 1 233 262A13.5 12.5 0 1 1 214.5 281.5"></path>
+                </g>
+              </mask>
+            </defs>
+            <g fill="none" stroke="url(#hdr369Grad)" stroke-width="13" stroke-linecap="square" stroke-linejoin="miter">
+              <g>
+                <path d="M177 160 230 68"></path>
+                <path d="M323 160 270 68"></path>
+                <path d="M212 160 250 96 288 160"></path>
+              </g>
+              <g>
+                <path d="M118 255 62 353"></path>
+                <path d="M136 286 97 352.5H174"></path>
+                <path d="M82 384H188"></path>
+              </g>
+              <g>
+                <path d="M382 255 438 353"></path>
+                <path d="M364 286 403 352.5H326"></path>
+                <path d="M418 384H312"></path>
+              </g>
+              <circle cx="250" cy="264" r="95" stroke-width="8"></circle>
+            </g>
+            <circle cx="250" cy="264" r="65" fill="url(#hdr369Grad)" mask="url(#hdr369Mask)"></circle>
+          </svg>
+        </div>
+        <div class="min-w-0">
+          <div class="flex items-baseline gap-1 sm:gap-1.5 whitespace-nowrap">
+            <span class="font-display font-extrabold text-base sm:text-xl tracking-tight text-[#C59B27]">369</span>
+            <span class="font-display font-bold text-sm sm:text-xl tracking-wide text-[#14171C]">TRACTOPARTES</span>
+          </div>
+          <span class="block font-mono-tech text-[8.5px] sm:text-[10px] uppercase tracking-[0.11em] sm:tracking-[0.22em] text-[#8F6C0D] font-semibold truncate">
+            Tu Nueva Imagen
+          </span>
+        </div>
+      </a>
+
+      <!-- Full Navigation matching & elevating 369tractopartes.com -->
+      <nav class="hidden xl:flex items-center gap-6 text-xs font-mono-tech uppercase tracking-[0.14em] text-[#4A5260]">
+        <a href="#modelo-3d-sitio" class="hover:text-[#9E7A14] font-medium transition-colors">Patio 3D</a>
+        <a href="#catalogo" class="hover:text-[#9E7A14] font-medium transition-colors">Catálogo (291+)</a>
+        <a href="#por-que-369" class="hover:text-[#9E7A14] font-medium transition-colors">Nosotros</a>
+        <a href="#audiovisual" class="hover:text-[#9E7A14] font-medium transition-colors">Videos &amp; TikTok</a>
+        <a href="#faq" class="hover:text-[#9E7A14] font-medium transition-colors">Preguntas</a>
+        <a href="#ubicacion" class="hover:text-[#9E7A14] font-medium transition-colors">Contacto</a>
+      </nav>
+
+      <div class="flex items-center gap-2 shrink-0">
+        <a href="https://wa.me/5215569089177?text=Hola%20369%20Tractopartes%2C%20quisiera%20cotizar%20una%20refacci%C3%B3n." target="_blank" rel="noopener noreferrer" class="hidden sm:inline-flex items-center gap-2 px-3.5 py-2.5 border border-[#E5DEC9] bg-[#FAF8F3] hover:border-[#D4AF37] text-xs font-mono-tech font-semibold text-[#14171C] transition-colors">
+          <span>WhatsApp</span>
+        </a>
+        <button id="open-cart-btn" type="button" class="inline-flex items-center gap-1.5 sm:gap-2.5 px-2.5 sm:px-4 py-2 sm:py-2.5 btn-gold text-[11px] sm:text-xs font-mono-tech uppercase tracking-wider font-semibold cursor-pointer rounded-xs">
+          <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z" />
+          </svg>
+          <span class="hidden xs:inline sm:inline">Pedido</span>
+          <span id="cart-count" class="px-1.5 py-0.5 bg-white text-[#9E7A14] font-bold rounded-xs text-[10px] sm:text-[11px]">0</span>
+        </button>
+        <!-- Mobile Hamburger Button -->
+        <button id="mobile-menu-btn" type="button" aria-label="Abrir menú" aria-expanded="false" class="xl:hidden w-10 h-10 bg-[#FAF8F3] border border-[#D4AF37]/60 text-[#14171C] flex items-center justify-center cursor-pointer">
+          <svg id="mobile-menu-icon-open" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+          <svg id="mobile-menu-icon-close" class="w-5 h-5 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile & Tablet Slide-Down Navigation Menu -->
+    <div id="mobile-menu-panel" class="hidden xl:hidden bg-white border-t border-[#E5DEC9] shadow-xl">
+      <div class="max-w-7xl mx-auto px-4 py-5 space-y-4">
+        <nav class="grid grid-cols-2 gap-2.5 text-xs font-mono-tech uppercase tracking-wider">
+          <a href="#modelo-3d-sitio" class="mobile-nav-link px-3.5 py-3 bg-[#FAF8F3] border border-[#E5DEC9] active:border-[#D4AF37] font-semibold text-[#14171C]">01 · Patio 3D</a>
+          <a href="#catalogo" class="mobile-nav-link px-3.5 py-3 bg-[#FAF8F3] border border-[#E5DEC9] active:border-[#D4AF37] font-semibold text-[#14171C]">02 · Catálogo (291+)</a>
+          <a href="#por-que-369" class="mobile-nav-link px-3.5 py-3 bg-[#FAF8F3] border border-[#E5DEC9] active:border-[#D4AF37] font-semibold text-[#14171C]">03 · Nosotros</a>
+          <a href="#audiovisual" class="mobile-nav-link px-3.5 py-3 bg-[#FAF8F3] border border-[#E5DEC9] active:border-[#D4AF37] font-semibold text-[#14171C]">04 · Videos &amp; TikTok</a>
+          <a href="#faq" class="mobile-nav-link px-3.5 py-3 bg-[#FAF8F3] border border-[#E5DEC9] active:border-[#D4AF37] font-semibold text-[#14171C]">05 · Preguntas</a>
+          <a href="#ubicacion" class="mobile-nav-link px-3.5 py-3 bg-[#FAF8F3] border border-[#E5DEC9] active:border-[#D4AF37] font-semibold text-[#14171C]">06 · Ubicación GPS</a>
+        </nav>
+        <div class="grid grid-cols-2 gap-2.5 pt-2 border-t border-[#E5DEC9]">
+          <a href="https://wa.me/5215569089177?text=Hola%20369%20Tractopartes%2C%20quisiera%20cotizar%20una%20refacci%C3%B3n." target="_blank" rel="noopener noreferrer" class="py-3 text-center btn-gold font-mono-tech text-xs font-bold uppercase tracking-wider">
+            💬 WhatsApp Ventas
+          </a>
+          <a href="tel:+525569089177" class="py-3 text-center bg-[#FAF8F3] border border-[#D4AF37] font-mono-tech text-xs font-bold uppercase tracking-wider text-[#14171C]">
+            📞 Llamar Ahora
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO 3D: WHITE & GOLD + OFFICIAL 369 LOGO EXTRUDED IN 3D + REAL WEBSITE VALUE PROPOSITION -->
+  <section class="relative min-h-[88vh] flex items-center border-b border-[#E5DEC9] luxury-grid overflow-hidden">
+    <div class="pointer-events-none absolute -top-28 right-8 w-[540px] h-[540px] rounded-full opacity-35 blur-[120px]" style="background: radial-gradient(circle, #E5C158 0%, transparent 70%);"></div>
+    <div class="pointer-events-none absolute -bottom-24 left-10 w-[420px] h-[360px] rounded-full opacity-25 blur-[110px]" style="background: radial-gradient(circle, #D4AF37 0%, transparent 70%);"></div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 py-8 sm:py-12 lg:py-18 w-full grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center relative z-10">
+      <!-- Left Editorial Column -->
+      <div class="lg:col-span-6 space-y-5 sm:space-y-6">
+        <div class="flex flex-wrap items-center gap-2">
+          <span class="inline-flex items-center gap-1.5 px-2.5 sm:px-3.5 py-1.5 bg-[#FAF8F3] border border-[#D4AF37]/60 text-[10px] sm:text-[11px] font-mono-tech uppercase tracking-[0.12em] sm:tracking-[0.16em] text-[#8F6C0D] font-semibold">
+            <span class="w-2 h-2 rounded-full bg-[#D4AF37] shrink-0"></span>
+            Jilotzingo · A minutos de 3 Autopistas
+          </span>
+          <span class="px-2.5 sm:px-3 py-1.5 bg-[#14171C] text-[#F5D778] text-[9.5px] sm:text-[10px] font-mono-tech uppercase tracking-[0.15em] font-semibold">
+            III VI IX TRACTOPARTES S.A. DE C.V.
+          </span>
+        </div>
+
+        <h1 class="font-display text-[1.95rem] sm:text-5xl lg:text-[3.25rem] font-bold leading-[1.12] sm:leading-[1.09] tracking-tight text-[#14171C]">
+          Tractopartes e ingeniería para <span class="gold-text-gradient">mantener tu unidad en el camino.</span>
+        </h1>
+
+        <p class="text-sm sm:text-lg text-[#3A404A] max-w-xl leading-relaxed">
+          Refacciones <strong>importadas directamente de Estados Unidos</strong> (con pedimento en cabinas y cortes) y stock OEM de mostrador. Precisión en cada kilómetro a minutos de la <strong>México–Pachuca, Circuito Exterior Mexiquense y Arco Norte</strong>.
+        </p>
+
+        <div class="flex flex-col sm:flex-row sm:flex-wrap items-stretch sm:items-center gap-3 pt-1">
+          <a href="#modelo-3d-sitio" class="inline-flex items-center justify-center gap-2.5 px-6 py-3.5 sm:py-4 btn-gold font-semibold text-xs sm:text-sm tracking-[0.11em] uppercase rounded-xs">
+            <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M21 16V8a2 2 0 00-1-1.73l-7-4a2 2 0 00-2 0l-7 4A2 2 0 003 8v8a2 2 0 001 1.73l7 4a2 2 0 002 0l7-4A2 2 0 0021 16z" />
+              <polyline stroke-linecap="round" stroke-linejoin="round" points="3.27 6.96 12 12.01 20.73 6.96" />
+              <line stroke-linecap="round" stroke-linejoin="round" x1="12" y1="22.08" x2="12" y2="12" />
+            </svg>
+            <span>Recorrido &amp; Maqueta 3D</span>
+          </a>
+
+          <a href="#catalogo" class="inline-flex items-center justify-center gap-2 px-6 py-3.5 sm:py-4 border border-[#D4AF37] bg-white text-[#14171C] hover:bg-[#FAF8F3] text-xs sm:text-sm font-semibold tracking-[0.1em] uppercase transition-colors rounded-xs">
+            <span>Ver 291+ Unidades y OEM</span>
+            <span class="text-[#C59B27]">→</span>
+          </a>
+        </div>
+
+        <!-- Real Verified Metrics from 369tractopartes.com (Zero glitchy counters!) -->
+        <div class="pt-5 sm:pt-6 border-t border-[#E5DEC9] grid grid-cols-2 sm:grid-cols-4 gap-2.5 sm:gap-3.5">
+          <div class="p-3 sm:p-3.5 bg-[#FAF8F3] border border-[#E5DEC9]">
+            <p class="font-mono-tech text-base sm:text-lg font-bold text-[#9E7A14]">291+</p>
+            <p class="text-[10px] font-mono-tech text-[#5A6270] uppercase tracking-wider mt-0.5">Unidades en Patio</p>
+          </div>
+          <div class="p-3 sm:p-3.5 bg-[#FAF8F3] border border-[#E5DEC9]">
+            <p class="font-mono-tech text-base sm:text-lg font-bold text-[#14171C]">EE.UU.</p>
+            <p class="text-[10px] font-mono-tech text-[#5A6270] uppercase tracking-wider mt-0.5">Origen Mercancía</p>
+          </div>
+          <div class="p-3 sm:p-3.5 bg-[#FAF8F3] border border-[#E5DEC9]">
+            <p class="font-mono-tech text-base sm:text-lg font-bold text-[#14171C]">2020·23</p>
+            <p class="text-[10px] font-mono-tech text-[#5A6270] uppercase tracking-wider mt-0.5">S.A. de C.V.</p>
+          </div>
+          <div class="p-3 sm:p-3.5 bg-[#FAF8F3] border border-[#E5DEC9]">
+            <p class="font-mono-tech text-base sm:text-lg font-bold text-[#9E7A14]">3 Rutas</p>
+            <p class="text-[10px] font-mono-tech text-[#5A6270] uppercase tracking-wider mt-0.5">Autopistas Clave</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Column: 3D Extruded Official 369tractopartes.com Logo -->
+      <div class="lg:col-span-6">
+        <div class="relative h-[340px] sm:h-[500px] w-full bg-gradient-to-b from-[#FFFFFF] via-[#FAF8F3] to-[#F3EDE0] border border-[#D4AF37]/55 shadow-[0_24px_60px_-15px_rgba(197,155,39,0.24)] overflow-hidden">
+          <span class="absolute top-0 left-0 w-4 h-4 border-t-2 border-l-2 border-[#C59B27] z-20"></span>
+          <span class="absolute top-0 right-0 w-4 h-4 border-t-2 border-r-2 border-[#C59B27] z-20"></span>
+          <span class="absolute bottom-0 left-0 w-4 h-4 border-b-2 border-l-2 border-[#C59B27] z-20"></span>
+          <span class="absolute bottom-0 right-0 w-4 h-4 border-b-2 border-r-2 border-[#C59B27] z-20"></span>
+
+          <div class="absolute top-3 left-3 right-3 sm:top-3.5 sm:left-4 sm:right-4 flex items-center justify-between gap-2 z-20 pointer-events-none">
+            <span class="px-2 sm:px-2.5 py-1 bg-white/92 border border-[#E5DEC9] font-mono-tech text-[9px] sm:text-[10px] uppercase tracking-wider sm:tracking-widest text-[#8F6C0D] font-bold truncate">
+              LOGO OFICIAL 369 // ORO 24K
+            </span>
+            <button id="toggle-logo-spin" type="button" class="pointer-events-auto shrink-0 px-2.5 py-1 bg-white/92 border border-[#D4AF37]/60 hover:bg-[#D4AF37] hover:text-white font-mono-tech text-[9.5px] sm:text-[10px] uppercase tracking-wider text-[#14171C] transition-colors cursor-pointer">
+              Giro 360°: ON
+            </button>
+          </div>
+
+          <div id="hero-3d-canvas" class="w-full h-full cursor-grab active:cursor-grabbing relative z-10"></div>
+
+          <div class="absolute bottom-3 left-3 right-3 sm:bottom-3.5 sm:left-4 sm:right-4 flex items-center justify-between gap-2 text-[9.5px] sm:text-[11px] font-mono-tech text-[#5A6270] pointer-events-none z-20">
+            <span class="truncate">ATENCIÓN Y SERVICIO · TU NUEVA IMAGEN</span>
+            <span class="text-[#9E7A14] font-semibold shrink-0">DESLIZA 360°</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ARCHITECTURAL MARQUEE TICKER (INSPIRED BY 369TRACTOPARTES.COM IN WHITE & GOLD) -->
+  <div class="bg-[#FAF8F3] border-b border-[#E5DEC9] py-3 overflow-hidden">
+    <div class="marquee-track font-mono-tech text-xs uppercase tracking-[0.22em] text-[#8F6C0D] font-semibold">
+      <span class="mx-6">★ ATENCIÓN Y SERVICIO, TU NUEVA IMAGEN</span>
+      <span class="mx-6 text-[#14171C]">• 48 CABINAS · 68 DIFERENCIALES · 42 EJES DELANTEROS · 36 MOTORES · 32 CABEZAS · 29 COFRES · 22 MANCUERNAS · 14 CORTES CON PEDIMENTO</span>
+      <span class="mx-6">★ CLIENTES DE 9 ESTADOS NOS VISITAN EN SAN MARCOS JILOTZINGO</span>
+      <span class="mx-6 text-[#14171C]">• KENWORTH · FREIGHTLINER · INTERNATIONAL · VOLVO · PETERBILT · MACK · MERCEDES-BENZ · ISUZU</span>
+      <span class="mx-6">★ ATENCIÓN Y SERVICIO, TU NUEVA IMAGEN</span>
+      <span class="mx-6 text-[#14171C]">• 48 CABINAS · 68 DIFERENCIALES · 42 EJES DELANTEROS · 36 MOTORES · 32 CABEZAS · 29 COFRES · 22 MANCUERNAS · 14 CORTES CON PEDIMENTO</span>
+      <span class="mx-6">★ CLIENTES DE 9 ESTADOS NOS VISITAN EN SAN MARCOS JILOTZINGO</span>
+      <span class="mx-6 text-[#14171C]">• KENWORTH · FREIGHTLINER · INTERNATIONAL · VOLVO · PETERBILT · MACK · MERCEDES-BENZ · ISUZU</span>
+    </div>
+  </div>
+
+  <!-- VISOR DE MODELAJE 3D INTERACTIVO DEL SITIO (PATIO DE 291 UNIDADES + MOSTRADOR) -->
+  <section id="modelo-3d-sitio" class="py-14 sm:py-20 border-b border-[#E5DEC9] bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6">
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-4 sm:gap-6 mb-6 sm:mb-8">
+        <div>
+          <div class="inline-flex items-center gap-2 text-[11px] sm:text-xs font-mono-tech uppercase tracking-[0.18em] sm:tracking-[0.2em] text-[#9E7A14] font-bold mb-2">
+            <span>● MAQUETA 3D INTERACTIVA DE LA TIENDA MATRIZ</span>
+          </div>
+          <h2 class="font-display text-2xl sm:text-4xl font-bold text-[#14171C]">
+            Recorrido 3D: Patio de 291 Unidades y Mostrador
+          </h2>
+          <p class="text-xs sm:text-sm text-[#4A5260] mt-2 max-w-2xl leading-relaxed">
+            Explora en 3D la fachada insignia en San Marcos Jilotzingo, el mostrador OEM, las naves con diferenciales y motores, y el patio de cabinas y cortes importados.
+          </p>
+        </div>
+
+        <!-- Horizontal Swipeable Zone Tabs on Mobile -->
+        <div id="tour-camera-tabs" class="flex flex-nowrap sm:flex-wrap overflow-x-auto no-scrollbar gap-2 pb-1 -mx-4 px-4 sm:mx-0 sm:px-0"></div>
+      </div>
+
+      <div class="relative w-full bg-[#F6F3EB] border-2 border-[#D4AF37]/60 shadow-[0_24px_60px_-15px_rgba(20,23,28,0.12)] overflow-hidden">
+        <!-- Dedicated 3D Viewport (Unobstructed on Mobile!) -->
+        <div class="relative h-[360px] sm:h-[580px] w-full overflow-hidden">
+          <div id="tour-3d-canvas" class="w-full h-full cursor-grab active:cursor-grabbing"></div>
+          <div id="tour-projected-pins" class="pointer-events-none absolute inset-0 overflow-hidden z-20"></div>
+
+          <div class="absolute top-3 left-3 sm:top-4 sm:left-4 max-w-[calc(100%-4.5rem)] z-30 pointer-events-none">
+            <div class="px-2.5 sm:px-3 py-1 sm:py-1.5 bg-white/95 backdrop-blur-md border border-[#D4AF37]/60 shadow-xs text-[9.5px] sm:text-[11px] font-mono-tech text-[#14171C] flex items-center gap-1.5 sm:gap-2">
+              <span class="w-2 h-2 rounded-full bg-[#D4AF37] animate-ping shrink-0"></span>
+              <span class="font-semibold truncate sm:hidden">MAQUETA 3D · SAN MARCOS JILOTZINGO</span>
+              <span class="font-semibold hidden sm:inline">TIENDA MATRIZ // EMILIANO ZAPATA MZ. 036, SAN MARCOS JILOTZINGO</span>
+            </div>
+          </div>
+
+          <div class="absolute top-3 right-3 sm:top-4 sm:right-4 z-30 flex flex-col gap-1.5 sm:gap-2">
+            <button id="tour-zoom-in" type="button" title="Acercar" class="w-9 h-9 bg-white/95 border border-[#E5DEC9] hover:border-[#D4AF37] text-[#14171C] font-mono-tech font-bold text-base shadow-xs flex items-center justify-center cursor-pointer">+</button>
+            <button id="tour-zoom-out" type="button" title="Alejar" class="w-9 h-9 bg-white/95 border border-[#E5DEC9] hover:border-[#D4AF37] text-[#14171C] font-mono-tech font-bold text-base shadow-xs flex items-center justify-center cursor-pointer">−</button>
+            <button id="tour-auto-orbit" type="button" title="Rotación 360°" class="px-2 py-2 bg-[#D4AF37] text-white font-mono-tech text-[10px] font-bold uppercase tracking-wider shadow-xs cursor-pointer">360°</button>
+            <button id="tour-reset-cam" type="button" title="Vista aérea" class="px-2 py-2 bg-white/95 border border-[#E5DEC9] hover:border-[#D4AF37] text-[#14171C] font-mono-tech text-[10px] font-semibold uppercase shadow-xs cursor-pointer">Aérea</button>
+          </div>
+
+          <div class="sm:hidden absolute bottom-2.5 right-3 z-20 px-2.5 py-1 bg-white/90 border border-[#E5DEC9] text-[9.5px] font-mono-tech text-[#5A6270] pointer-events-none">
+            👆 Desliza horizontal: 360° · Pellizca: Zoom
+          </div>
+
+          <div class="hidden md:flex absolute bottom-4 right-4 z-30 px-3.5 py-2 bg-white/92 backdrop-blur-xs border border-[#E5DEC9] text-[11px] font-mono-tech text-[#5A6270] items-center gap-3 pointer-events-none">
+            <span>🖱️ Arrastra: Rotar 360°</span>
+            <span>•</span>
+            <span>🔍 Rueda: Zoom</span>
+            <span>•</span>
+            <span>📍 Clic en Pin: Volar a Zona</span>
+          </div>
+        </div>
+
+        <!-- Docked cleanly below 3D canvas on Mobile (< sm), Floating Glass Card on Desktop (sm+) -->
+        <div id="hotspot-card" class="relative sm:absolute sm:bottom-4 sm:left-4 sm:max-w-md z-30 bg-white sm:bg-white/96 sm:backdrop-blur-md border-t-2 sm:border-t border-t-[#D4AF37] sm:border-t-[#E5DEC9] sm:border-l-4 sm:border-l-[#D4AF37] sm:border border-[#E5DEC9] p-4 sm:p-5 sm:shadow-xl"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8 MARCAS OFICIALES DE TRACTOCAMIÓN + MOTORIZACIÓN (SWIPEABLE ON MOBILE) -->
+  <section class="py-7 sm:py-9 bg-[#FAF8F3] border-b border-[#E5DEC9]">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 space-y-3.5">
+      <div class="flex flex-wrap items-center justify-between gap-2">
+        <span class="font-mono-tech text-[10.5px] sm:text-[11px] uppercase tracking-[0.15em] sm:tracking-[0.2em] text-[#8F6C0D] font-bold">
+          Marcas &amp; Tren Motriz (Toca para filtrar):
+        </span>
+        <button type="button" data-brand="" class="brand-chip font-mono-tech text-xs font-bold text-[#9E7A14] underline cursor-pointer">
+          Ver todas
+        </button>
+      </div>
+      <div class="flex flex-nowrap sm:flex-wrap overflow-x-auto no-scrollbar items-center gap-2.5 pb-1 -mx-4 px-4 sm:mx-0 sm:px-0">
+        <button type="button" data-brand="Kenworth" class="brand-chip shrink-0 px-3.5 py-2 bg-white border border-[#E5DEC9] hover:border-[#D4AF37] font-mono-tech text-xs font-bold tracking-[0.14em] text-[#14171C] shadow-2xs cursor-pointer">KENWORTH</button>
+        <button type="button" data-brand="Freightliner" class="brand-chip shrink-0 px-3.5 py-2 bg-white border border-[#E5DEC9] hover:border-[#D4AF37] font-mono-tech text-xs font-bold tracking-[0.14em] text-[#14171C] shadow-2xs cursor-pointer">FREIGHTLINER</button>
+        <button type="button" data-brand="International" class="brand-chip shrink-0 px-3.5 py-2 bg-white border border-[#E5DEC9] hover:border-[#D4AF37] font-mono-tech text-xs font-bold tracking-[0.14em] text-[#14171C] shadow-2xs cursor-pointer">INTERNATIONAL</button>
+        <button type="button" data-brand="Volvo" class="brand-chip shrink-0 px-3.5 py-2 bg-white border border-[#E5DEC9] hover:border-[#D4AF37] font-mono-tech text-xs font-bold tracking-[0.14em] text-[#14171C] shadow-2xs cursor-pointer">VOLVO</button>
+        <button type="button" data-brand="Peterbilt" class="brand-chip shrink-0 px-3.5 py-2 bg-white border border-[#E5DEC9] hover:border-[#D4AF37] font-mono-tech text-xs font-bold tracking-[0.14em] text-[#14171C] shadow-2xs cursor-pointer">PETERBILT</button>
+        <button type="button" data-brand="Cummins" class="brand-chip shrink-0 px-3.5 py-2 bg-white border border-[#E5DEC9] hover:border-[#D4AF37] font-mono-tech text-xs font-bold tracking-[0.14em] text-[#9E7A14] shadow-2xs cursor-pointer">CUMMINS</button>
+        <button type="button" data-brand="Caterpillar" class="brand-chip shrink-0 px-3.5 py-2 bg-white border border-[#E5DEC9] hover:border-[#D4AF37] font-mono-tech text-xs font-bold tracking-[0.14em] text-[#9E7A14] shadow-2xs cursor-pointer">CATERPILLAR</button>
+        <button type="button" data-brand="Eaton" class="brand-chip shrink-0 px-3.5 py-2 bg-white border border-[#E5DEC9] hover:border-[#D4AF37] font-mono-tech text-xs font-bold tracking-[0.14em] text-[#9E7A14] shadow-2xs cursor-pointer">EATON · ROCKWELL · SPICER</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- CATÁLOGO UNIFICADO: MOSTRADOR OEM (catalogo369.json) + 291 UNIDADES IMPORTADAS EE.UU. -->
+  <section id="catalogo" class="py-20 border-b border-[#E5DEC9] bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6">
+      <!-- Summary Overview of the 8 Real Heavy Categories (291 Units from 369tractopartes.com) -->
+      <div class="mb-12">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-6">
+          <div>
+            <p class="text-xs font-mono-tech uppercase tracking-[0.2em] text-[#9E7A14] font-bold mb-2">
+              Inventario Real Importado EE.UU. + Mostrador OEM
+            </p>
+            <h2 class="font-display text-3xl sm:text-4xl font-bold text-[#14171C]">
+              291 Unidades Mayores &amp; Refacciones de Alta Rotación
+            </h2>
+          </div>
+          <p class="text-xs font-mono-tech text-[#5A6270] bg-[#FAF8F3] px-3.5 py-2 border border-[#E5DEC9]">
+            Haz clic en cualquier línea para filtrar fichas y agregar a tu cotización WhatsApp
+          </p>
+        </div>
+
+        <!-- 8 Heavy Inventory Category Counters from 369tractopartes.com -->
+        <div id="heavy-summary-grid" class="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-8 gap-3">
+          <!-- Populated dynamically -->
+        </div>
+      </div>
+
+      <!-- Mode Switcher + Instant Search + Price Sort -->
+      <div class="p-4 sm:p-5 bg-[#FAF8F3] border border-[#E5DEC9] mb-6 sm:mb-8 flex flex-col lg:flex-row lg:items-center justify-between gap-3.5 sm:gap-4">
+        <div class="flex flex-nowrap sm:flex-wrap overflow-x-auto no-scrollbar gap-2 pb-1 sm:pb-0" id="inventory-mode-tabs">
+          <button type="button" data-mode="all" class="mode-btn shrink-0 px-3.5 sm:px-4 py-2.5 btn-gold text-xs font-mono-tech font-bold uppercase tracking-wider cursor-pointer">
+            Todo el Catálogo (14)
+          </button>
+          <button type="button" data-mode="oem" class="mode-btn shrink-0 px-3.5 sm:px-4 py-2.5 bg-white border border-[#E5DEC9] hover:border-[#D4AF37] text-xs font-mono-tech font-semibold uppercase tracking-wider text-[#14171C] cursor-pointer">
+            Mostrador OEM c/Precio (6)
+          </button>
+          <button type="button" data-mode="heavy" class="mode-btn shrink-0 px-3.5 sm:px-4 py-2.5 bg-white border border-[#E5DEC9] hover:border-[#D4AF37] text-xs font-mono-tech font-semibold uppercase tracking-wider text-[#14171C] cursor-pointer">
+            Unidades Importadas EE.UU. (8)
+          </button>
+        </div>
+
+        <div class="flex flex-col sm:flex-row gap-2.5 sm:gap-3 w-full lg:w-auto">
+          <div class="relative flex-1 sm:w-[340px]">
+            <svg class="w-4 h-4 text-[#9E7A14] absolute left-3.5 top-1/2 -translate-y-1/2" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+            <input id="search-input" type="search" placeholder="Buscar OEM (4707Q), Cabina, Cat C15..." class="w-full pl-10 pr-4 py-2.5 bg-white border border-[#E5DEC9] text-base sm:text-sm font-mono-tech text-[#14171C] placeholder-[#7A8290] focus:outline-none focus:border-[#D4AF37]" />
+          </div>
+          <select id="sort-select" aria-label="Ordenar" class="px-3.5 py-2.5 bg-white border border-[#E5DEC9] text-base sm:text-xs font-mono-tech text-[#14171C] focus:outline-none focus:border-[#D4AF37] cursor-pointer">
+            <option value="default">Orden: Destacados</option>
+            <option value="asc">Precio: Menor a Mayor</option>
+            <option value="desc">Precio: Mayor a Menor</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- Category Filter Pills (Swipeable on Mobile) -->
+      <div id="category-tabs" class="flex flex-nowrap sm:flex-wrap overflow-x-auto no-scrollbar gap-2 mb-8 sm:mb-10 pb-4 border-b border-[#E5DEC9] -mx-4 px-4 sm:mx-0 sm:px-0"></div>
+
+      <!-- Products & Heavy Units Grid -->
+      <div id="products-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7"></div>
+
+      <div id="empty-catalog" class="hidden p-12 bg-[#FAF8F3] border border-dashed border-[#D4AF37] text-center space-y-4">
+        <p class="font-mono-tech text-sm text-[#4A5260]">No encontramos coincidencias exactas con ese filtro.</p>
+        <button id="reset-catalog-btn" type="button" class="px-5 py-2.5 btn-gold text-xs font-mono-tech uppercase tracking-wider font-semibold cursor-pointer">
+          Restablecer Inventario Completo
+        </button>
+      </div>
+
+      <!-- 3-Step Express Sourcing Banner (Upgraded from 369tractopartes.com) -->
+      <div class="mt-14 p-8 bg-gradient-to-r from-[#FAF8F3] via-[#FFFFFF] to-[#F3EDE0] border border-[#D4AF37]/60 shadow-xs flex flex-col lg:flex-row lg:items-center justify-between gap-6">
+        <div class="space-y-1.5 max-w-xl">
+          <span class="font-mono-tech text-[11px] uppercase tracking-[0.2em] text-[#9E7A14] font-bold">
+            Cotización Especializada en 1 Paso · Crédito a Clientes Frecuentes
+          </span>
+          <h3 class="font-display text-xl sm:text-2xl font-bold text-[#14171C]">
+            ¿Buscas otro paso de diferencial, corte con pedimento, motor o refacción difícil?
+          </h3>
+          <p class="text-xs sm:text-sm text-[#4A5260]">
+            Indícanos marca, modelo, año o número OEM. Las piezas de mayor rotación las entregamos al instante y las especiales las conseguimos en tiempo récord.
+          </p>
+        </div>
+        <form id="custom-part-form" class="flex flex-col sm:flex-row gap-3 w-full lg:w-auto">
+          <input id="custom-part-input" type="text" required placeholder="Ej. Cabina Cascadia, Diferencial 11/39..." class="sm:w-72 px-4 py-3.5 bg-white border border-[#D9CEB2] text-base sm:text-xs font-mono-tech text-[#14171C] placeholder-[#7A8290] focus:outline-none focus:border-[#D4AF37]" />
+          <button type="submit" class="px-6 py-3.5 btn-gold text-xs font-mono-tech font-bold uppercase tracking-wider cursor-pointer whitespace-nowrap">
+            Enviar a Ventas WhatsApp →
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ¿POR QUÉ 369? + HISTORIA (2020-2023) + COBERTURA A 9 ESTADOS (FROM 369TRACTOPARTES.COM) -->
+  <section id="por-que-369" class="py-20 border-b border-[#E5DEC9] bg-[#FAF8F3]">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 space-y-16">
+      <!-- Story + Real Daytime Facade Photo from 369tractopartes.com -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+        <div class="lg:col-span-7 space-y-5">
+          <span class="font-mono-tech text-xs uppercase tracking-[0.2em] text-[#9E7A14] font-bold">
+            Desde 2020 · III VI IX Tractopartes, S.A. de C.V.
+          </span>
+          <h2 class="font-display text-3xl sm:text-4xl font-bold text-[#14171C]">
+            Más que vender refacciones, te asesoramos para volver al camino.
+          </h2>
+          <p class="text-sm sm:text-base text-[#3A404A] leading-relaxed">
+            Iniciamos operaciones en <strong>2020</strong> y nos consolidamos legalmente en <strong>2023</strong> desde nuestra tienda matriz en <strong>San Marcos Jilotzingo, Estado de México</strong>. Contamos con mercancía importada de Estados Unidos cuidadosamente seleccionada —incluyendo cabinas y cortes básicos con <strong>pedimento de importación</strong>— así como líneas nuevas económicas y equipo original (OEM) para cada presupuesto.
+          </p>
+
+          <!-- 9 States Coverage Pills from 369tractopartes.com -->
+          <div class="pt-2 space-y-2.5">
+            <p class="font-mono-tech text-[11px] uppercase tracking-[0.16em] text-[#8F6C0D] font-bold">
+              Operadores y flotillas de 9 estados vienen a surtirse con nosotros:
+            </p>
+            <div class="flex flex-wrap gap-2 text-[11px] font-mono-tech">
+              <span class="px-3 py-1 bg-white border border-[#D4AF37]/50 text-[#14171C] font-semibold">CDMX</span>
+              <span class="px-3 py-1 bg-white border border-[#D4AF37]/50 text-[#14171C] font-semibold">Hidalgo</span>
+              <span class="px-3 py-1 bg-white border border-[#D4AF37]/50 text-[#14171C] font-semibold">Querétaro</span>
+              <span class="px-3 py-1 bg-white border border-[#D4AF37]/50 text-[#14171C] font-semibold">Puebla</span>
+              <span class="px-3 py-1 bg-white border border-[#D4AF37]/50 text-[#14171C] font-semibold">Guanajuato</span>
+              <span class="px-3 py-1 bg-white border border-[#D4AF37]/50 text-[#14171C] font-semibold">Michoacán</span>
+              <span class="px-3 py-1 bg-white border border-[#D4AF37]/50 text-[#14171C] font-semibold">Morelos</span>
+              <span class="px-3 py-1 bg-white border border-[#D4AF37]/50 text-[#14171C] font-semibold">Tlaxcala</span>
+              <span class="px-3 py-1 bg-white border border-[#D4AF37]/50 text-[#14171C] font-semibold">Veracruz</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Real Facade Photo from 369tractopartes.com with graceful architectural fallback -->
+        <div class="lg:col-span-5">
+          <div class="relative bg-white p-3 border border-[#D4AF37]/60 shadow-lg">
+            <div class="relative aspect-[4/3] bg-[#14171C] overflow-hidden flex items-center justify-center">
+              <img
+                src="https://369tractopartes.com/_astro/fachada-dia.BnUZfgxC_1HABOQ.webp"
+                alt="Fachada Oficial 369 Tractopartes en San Marcos Jilotzingo"
+                loading="lazy"
+                onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+                class="w-full h-full object-cover"
+              />
+              <div class="hidden flex-col items-center justify-center p-6 text-center text-white">
+                <span class="font-display text-2xl font-bold text-[#D4AF37]">369 TRACTOPARTES</span>
+                <span class="font-mono-tech text-xs mt-1">ATENCIÓN Y SERVICIO · TU NUEVA IMAGEN</span>
+              </div>
+              <span class="absolute bottom-3 left-3 px-3 py-1 bg-white/95 border border-[#D4AF37] font-mono-tech text-[10px] font-bold text-[#14171C] uppercase">
+                FACHADA REAL // TIENDA MATRIZ JILOTZINGO
+              </span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 6 Real Value Propositions from 369tractopartes.com -->
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div class="card-luxury p-6 space-y-2">
+          <span class="font-mono-tech text-xs font-bold text-[#9E7A14]">01 // IMPORTACIÓN EE.UU.</span>
+          <h3 class="font-display text-lg font-bold text-[#14171C]">Mercancía Seleccionada</h3>
+          <p class="text-xs sm:text-sm text-[#4A5260] leading-relaxed">Principales unidades y componentes importados de Estados Unidos con pedimento de importación en cabinas y cortes básicos.</p>
+        </div>
+        <div class="card-luxury p-6 space-y-2">
+          <span class="font-mono-tech text-xs font-bold text-[#9E7A14]">02 // ASESORÍA TÉCNICA</span>
+          <h3 class="font-display text-lg font-bold text-[#14171C]">Especialistas en Servicio Pesado</h3>
+          <p class="text-xs sm:text-sm text-[#4A5260] leading-relaxed">No solo vendemos: validamos paso de diferencial, caballaje, código OEM y compatibilidad exacta para tu camión.</p>
+        </div>
+        <div class="card-luxury p-6 space-y-2">
+          <span class="font-mono-tech text-xs font-bold text-[#9E7A14]">03 // AMPLIO CATÁLOGO</span>
+          <h3 class="font-display text-lg font-bold text-[#14171C]">Todas las Marcas y Años</h3>
+          <p class="text-xs sm:text-sm text-[#4A5260] leading-relaxed">291+ unidades mayores desmontadas más refacciones frecuentes de frenos, suspensión, motor, eléctrico y embragues.</p>
+        </div>
+        <div class="card-luxury p-6 space-y-2">
+          <span class="font-mono-tech text-xs font-bold text-[#9E7A14]">04 // ENTREGA RÁPIDA</span>
+          <h3 class="font-display text-lg font-bold text-[#14171C]">Rotación Inmediata</h3>
+          <p class="text-xs sm:text-sm text-[#4A5260] leading-relaxed">Piezas de alta rotación al instante en mostrador y tiempos cortos de búsqueda en componentes difíciles de conseguir.</p>
+        </div>
+        <div class="card-luxury p-6 space-y-2">
+          <span class="font-mono-tech text-xs font-bold text-[#9E7A14]">05 // CRÉDITO Y BENEFICIOS</span>
+          <h3 class="font-display text-lg font-bold text-[#14171C]">Aliados de tu Flotilla</h3>
+          <p class="text-xs sm:text-sm text-[#4A5260] leading-relaxed">Otorgamos crédito para clientes frecuentes y descuentos preferenciales a través de nuestras plataformas digitales.</p>
+        </div>
+        <div class="card-luxury p-6 space-y-2">
+          <span class="font-mono-tech text-xs font-bold text-[#9E7A14]">06 // CADA PRESUPUESTO</span>
+          <h3 class="font-display text-lg font-bold text-[#14171C]">Línea Económica a Original</h3>
+          <p class="text-xs sm:text-sm text-[#4A5260] leading-relaxed">Diversidad de opciones nuevas e importadas desmontadas con o sin servicio para ajustarnos a tu operación.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SALA AUDIOVISUAL DUAL + TIKTOK OFICIAL @369TRACTOPARTES -->
+  <section id="audiovisual" class="py-20 border-b border-[#E5DEC9] bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6">
+      <div class="mb-10 flex flex-col md:flex-row md:items-end justify-between gap-4">
+        <div>
+          <p class="text-xs font-mono-tech uppercase tracking-[0.2em] text-[#9E7A14] font-bold mb-2">
+            Sala Audiovisual Dual &amp; Redes Oficiales
+          </p>
+          <h2 class="font-display text-3xl sm:text-4xl font-bold text-[#14171C]">
+            Instalaciones, Proceso Express y TikTok @369tractopartes
+          </h2>
+        </div>
+        <div class="flex flex-wrap gap-2.5">
+          <a href="https://www.tiktok.com/@369tractopartes" target="_blank" rel="noopener noreferrer" class="px-4 py-2 bg-[#FAF8F3] border border-[#D4AF37] font-mono-tech text-xs font-bold text-[#14171C] hover:bg-[#D4AF37] hover:text-white transition-colors">
+            TikTok @369tractopartes ↗
+          </a>
+          <a href="https://www.facebook.com/p/369-Tractopartes-100094743980685/" target="_blank" rel="noopener noreferrer" class="px-4 py-2 bg-[#FAF8F3] border border-[#E5DEC9] hover:border-[#D4AF37] font-mono-tech text-xs font-bold text-[#14171C] transition-colors">
+            Facebook Oficial ↗
+          </a>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+        <!-- Video Player 1 -->
+        <div class="card-luxury overflow-hidden flex flex-col">
+          <div class="relative aspect-video bg-[#14171C] overflow-hidden">
+            <canvas id="vid-canvas-1" width="640" height="360" class="w-full h-full object-cover"></canvas>
+            <span class="absolute top-3 left-3 px-2.5 py-1 bg-white/95 text-[#14171C] border border-[#D4AF37] font-mono-tech text-[10px] font-bold uppercase tracking-widest">
+              VIDEO 01 // /videos/presentacion-369.mp4
+            </span>
+            <button type="button" data-vid="1" class="vid-toggle-btn absolute inset-0 flex items-center justify-center bg-black/15 hover:bg-black/5 transition-colors cursor-pointer group">
+              <span class="w-16 h-16 rounded-full btn-gold flex items-center justify-center shadow-2xl group-hover:scale-105 transition-transform">
+                <svg class="w-6 h-6 ml-0.5" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+              </span>
+            </button>
+          </div>
+          <div class="p-6 bg-white flex items-center justify-between gap-4">
+            <div>
+              <h3 class="font-display text-xl font-bold text-[#14171C]">Conoce Nuestras Instalaciones</h3>
+              <p class="text-xs sm:text-sm text-[#5A6270] mt-1">Recorrido por tienda matriz, patio de 291 unidades importadas y mostrador en Jilotzingo.</p>
+            </div>
+            <a href="https://www.tiktok.com/@369tractopartes/video/7707020344124771605" target="_blank" rel="noopener noreferrer" class="font-mono-tech text-[11px] text-[#9E7A14] uppercase font-bold hover:underline shrink-0">
+              Ver Clip TikTok ↗
+            </a>
+          </div>
+        </div>
+
+        <!-- Video Player 2 -->
+        <div class="card-luxury overflow-hidden flex flex-col">
+          <div class="relative aspect-video bg-[#14171C] overflow-hidden">
+            <canvas id="vid-canvas-2" width="640" height="360" class="w-full h-full object-cover"></canvas>
+            <span class="absolute top-3 left-3 px-2.5 py-1 bg-white/95 text-[#14171C] border border-[#D4AF37] font-mono-tech text-[10px] font-bold uppercase tracking-widest">
+              VIDEO 02 // /videos/como-cotizar.mp4
+            </span>
+            <button type="button" data-vid="2" class="vid-toggle-btn absolute inset-0 flex items-center justify-center bg-black/15 hover:bg-black/5 transition-colors cursor-pointer group">
+              <span class="w-16 h-16 rounded-full btn-gold flex items-center justify-center shadow-2xl group-hover:scale-105 transition-transform">
+                <svg class="w-6 h-6 ml-0.5" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+              </span>
+            </button>
+          </div>
+          <div class="p-6 bg-white flex items-center justify-between gap-4">
+            <div>
+              <h3 class="font-display text-xl font-bold text-[#14171C]">Cómo Cotizar y Recoger en Minutos</h3>
+              <p class="text-xs sm:text-sm text-[#5A6270] mt-1">Arma tu pedido OEM o de unidades mayores, envíalo por WhatsApp y recoge cerca de las 3 autopistas.</p>
+            </div>
+            <a href="https://www.tiktok.com/@369tractopartes/video/7707010088770325778" target="_blank" rel="noopener noreferrer" class="font-mono-tech text-[11px] text-[#9E7A14] uppercase font-bold hover:underline shrink-0">
+              Ver Clip TikTok ↗
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RESEÑAS REALES DE GOOGLE MAPS (4.8 ★) + 7 PREGUNTAS FRECUENTES OFICIALES -->
+  <section id="faq" class="py-20 border-b border-[#E5DEC9] bg-[#FAF8F3]">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 space-y-16">
+      <!-- Google Reviews -->
+      <div id="resenas">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
+          <div>
+            <p class="text-xs font-mono-tech uppercase tracking-[0.2em] text-[#9E7A14] font-bold mb-2">
+              Calificación Verificada · 4.8 ★ (18 Opiniones)
+            </p>
+            <h2 class="font-display text-3xl sm:text-4xl font-bold text-[#14171C]">
+              Lo Que Dicen Operadores y Flotilleros
+            </h2>
+          </div>
+          <a href="https://maps.app.goo.gl/EUtYFVWKLbfp6k8S8" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-5 py-2.5 bg-white border border-[#D4AF37] text-xs font-mono-tech uppercase tracking-wider font-bold text-[#8F6C0D] hover:bg-[#D4AF37] hover:text-white transition-colors">
+            <span>Ver Ficha en Google Maps</span>
+            <span>↗</span>
+          </a>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+          <blockquote class="card-luxury p-6 flex flex-col justify-between gap-4">
+            <div>
+              <div class="text-[#D4AF37] text-sm tracking-widest mb-2">★★★★★</div>
+              <p class="text-sm text-[#3A404A] leading-relaxed">“Excelente atención, excelente servicio.”</p>
+            </div>
+            <footer class="pt-3 border-t border-[#E5DEC9] flex justify-between text-xs font-mono-tech">
+              <strong class="text-[#14171C]">Hugo Gutierrez</strong><span class="text-[#9E7A14]">Local Guide</span>
+            </footer>
+          </blockquote>
+          <blockquote class="card-luxury p-6 flex flex-col justify-between gap-4">
+            <div>
+              <div class="text-[#D4AF37] text-sm tracking-widest mb-2">★★★★★</div>
+              <p class="text-sm text-[#3A404A] leading-relaxed">“Empresa en expansión. Con buena atención de su personal, son precios de los mejores de la zona.”</p>
+            </div>
+            <footer class="pt-3 border-t border-[#E5DEC9] flex justify-between text-xs font-mono-tech">
+              <strong class="text-[#14171C]">Liliana Juarez</strong><span class="text-[#9E7A14]">Verificada</span>
+            </footer>
+          </blockquote>
+          <blockquote class="card-luxury p-6 flex flex-col justify-between gap-4">
+            <div>
+              <div class="text-[#D4AF37] text-sm tracking-widest mb-2">★★★★★</div>
+              <p class="text-sm text-[#3A404A] leading-relaxed">“Bastantes cosas, buenos precios y si no lo tienen te lo consiguen.”</p>
+            </div>
+            <footer class="pt-3 border-t border-[#E5DEC9] flex justify-between text-xs font-mono-tech">
+              <strong class="text-[#14171C]">Fernando Jaraleño</strong><span class="text-[#9E7A14]">Local Guide</span>
+            </footer>
+          </blockquote>
+          <blockquote class="card-luxury p-6 flex flex-col justify-between gap-4">
+            <div>
+              <div class="text-[#D4AF37] text-sm tracking-widest mb-2">★★★★★</div>
+              <p class="text-sm text-[#3A404A] leading-relaxed">“Encontré lo que buscaba, con una excelente atención y buenos precios.”</p>
+            </div>
+            <footer class="pt-3 border-t border-[#E5DEC9] flex justify-between text-xs font-mono-tech">
+              <strong class="text-[#14171C]">Jarin Martinez</strong><span class="text-[#9E7A14]">Verificada</span>
+            </footer>
+          </blockquote>
+        </div>
+      </div>
+
+      <!-- 7 Official FAQs from 369tractopartes.com -->
+      <div class="max-w-4xl mx-auto">
+        <div class="text-center mb-8">
+          <p class="text-xs font-mono-tech uppercase tracking-[0.2em] text-[#9E7A14] font-bold mb-2">Preguntas Frecuentes Oficiales</p>
+          <h3 class="font-display text-2xl sm:text-3xl font-bold text-[#14171C]">Todo Sobre Pedimentos, Crédito y Compatibilidad</h3>
+        </div>
+        <div class="space-y-3">
+          <details class="group bg-white border border-[#E5DEC9] open:border-[#D4AF37] p-5" open>
+            <summary class="flex items-center justify-between cursor-pointer font-display font-bold text-base text-[#14171C]">
+              <span>1. ¿Dónde se encuentra 369 Tractopartes y qué autopistas quedan cerca?</span>
+              <span class="font-mono-tech text-[#C59B27] group-open:rotate-45 transition-transform">+</span>
+            </summary>
+            <p class="mt-3 text-sm text-[#4A5260] leading-relaxed">Estamos en Emiliano Zapata Manzana 036, San Marcos, 55690 Jilotzingo, Estado de México, a pocos minutos de 3 vías estratégicas: <strong>Autopista México–Pachuca, Circuito Exterior Mexiquense y Arco Norte</strong>.</p>
+          </details>
+          <details class="group bg-white border border-[#E5DEC9] open:border-[#D4AF37] p-5">
+            <summary class="flex items-center justify-between cursor-pointer font-display font-bold text-base text-[#14171C]">
+              <span>2. ¿Sus refacciones son originales, importadas o genéricas?</span>
+              <span class="font-mono-tech text-[#C59B27] group-open:rotate-45 transition-transform">+</span>
+            </summary>
+            <p class="mt-3 text-sm text-[#4A5260] leading-relaxed">Manejamos mercancía nacional e importada, principalmente de Estados Unidos (incluyendo cabinas y cortes básicos con pedimento de importación), con opciones para cada presupuesto: desde líneas económicas hasta equipo original (OEM).</p>
+          </details>
+          <details class="group bg-white border border-[#E5DEC9] open:border-[#D4AF37] p-5">
+            <summary class="flex items-center justify-between cursor-pointer font-display font-bold text-base text-[#14171C]">
+              <span>3. ¿Para qué marcas de tractocamión tienen refacciones?</span>
+              <span class="font-mono-tech text-[#C59B27] group-open:rotate-45 transition-transform">+</span>
+            </summary>
+            <p class="mt-3 text-sm text-[#4A5260] leading-relaxed">Atendemos Kenworth, Freightliner, International, Volvo, Peterbilt, Mack, Mercedes-Benz, Isuzu y Sterling, además de motores Cummins, Caterpillar, Detroit Diesel, Paccar y diferenciales Eaton, Rockwell, Meritor y Spicer.</p>
+          </details>
+          <details class="group bg-white border border-[#E5DEC9] open:border-[#D4AF37] p-5">
+            <summary class="flex items-center justify-between cursor-pointer font-display font-bold text-base text-[#14171C]">
+              <span>4. ¿Ofrecen crédito a flotillas o clientes frecuentes?</span>
+              <span class="font-mono-tech text-[#C59B27] group-open:rotate-45 transition-transform">+</span>
+            </summary>
+            <p class="mt-3 text-sm text-[#4A5260] leading-relaxed">Sí, otorgamos crédito a nuestros clientes frecuentes y descuentos preferenciales en plataformas digitales. Pregunta por los requisitos directamente en mostrador o por WhatsApp.</p>
+          </details>
+          <details class="group bg-white border border-[#E5DEC9] open:border-[#D4AF37] p-5">
+            <summary class="flex items-center justify-between cursor-pointer font-display font-bold text-base text-[#14171C]">
+              <span>5. ¿Qué pasa si no tienen la pieza o me falta el número de parte?</span>
+              <span class="font-mono-tech text-[#C59B27] group-open:rotate-45 transition-transform">+</span>
+            </summary>
+            <p class="mt-3 text-sm text-[#4A5260] leading-relaxed">Nuestro equipo te brinda asesoría técnica especializada con la marca, modelo, año o foto de tu pieza. Las de alta rotación las tenemos al instante, y si es difícil de conseguir, la buscamos por ti en el menor tiempo posible.</p>
+          </details>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- UBICACIÓN, CONEXIÓN A 3 AUTOPISTAS, HORARIOS Y MAPA FUNCIONAL -->
+  <section id="ubicacion" class="py-20 bg-white border-b border-[#E5DEC9]">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 grid grid-cols-1 lg:grid-cols-12 gap-8">
+      <div class="lg:col-span-5 space-y-6">
+        <div class="p-8 bg-[#FAF8F3] border border-[#E5DEC9] space-y-4">
+          <span class="font-mono-tech text-xs uppercase tracking-[0.2em] text-[#9E7A14] font-bold">
+            Tienda Matriz · VX82+63 Jilotzingo
+          </span>
+          <h2 class="font-display text-2xl font-bold text-[#14171C]">
+            III VI IX TRACTOPARTES, S.A. DE C.V.
+          </h2>
+          <p class="text-sm text-[#3A404A] leading-relaxed">
+            Emiliano Zapata Manzana 036, San Marcos, 55690 San Marcos Jilotzingo, Estado de México.
+          </p>
+          <div class="p-3 bg-white border border-[#D4AF37]/45 space-y-1 font-mono-tech text-[11px]">
+            <p class="text-[#8F6C0D] font-bold uppercase">3 Autopistas a Minutos:</p>
+            <p class="text-[#14171C]">• Autopista México–Pachuca</p>
+            <p class="text-[#14171C]">• Circuito Exterior Mexiquense</p>
+            <p class="text-[#14171C]">• Arco Norte</p>
+          </div>
+
+          <div class="pt-2 flex flex-wrap gap-3">
+            <a href="https://www.google.com/maps/dir/?api=1&destination=19.8655055,-99.0498467" target="_blank" rel="noopener noreferrer" class="px-5 py-3 btn-gold text-xs font-mono-tech font-bold uppercase tracking-wider">
+              Trazar Ruta GPS →
+            </a>
+            <a href="tel:+525569089177" class="px-4 py-3 border border-[#E5DEC9] bg-white hover:border-[#D4AF37] text-xs font-mono-tech font-bold text-[#14171C]">
+              Tel: 55 6908 9177
+            </a>
+          </div>
+        </div>
+
+        <div class="p-8 bg-[#FAF8F3] border border-[#E5DEC9] space-y-4">
+          <span class="font-mono-tech text-xs uppercase tracking-[0.2em] text-[#9E7A14] font-bold">
+            Horarios de Atención
+          </span>
+          <ul class="space-y-3 text-sm font-mono-tech pt-1">
+            <li class="flex justify-between pb-3 border-b border-[#E5DEC9]">
+              <span class="text-[#5A6270]">Lunes a Viernes</span>
+              <strong class="text-[#14171C]">8:30 AM – 6:00 PM</strong>
+            </li>
+            <li class="flex justify-between pb-3 border-b border-[#E5DEC9]">
+              <span class="text-[#5A6270]">Sábado</span>
+              <strong class="text-[#14171C]">8:30 AM – 2:00 PM</strong>
+            </li>
+            <li class="flex justify-between">
+              <span class="text-[#5A6270]">Domingo</span>
+              <strong class="text-red-600">Cerrado</strong>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Fixed Working Google Maps Embed (fixing the blank/black map on their current /contacto/ page!) -->
+      <div class="lg:col-span-7 bg-[#FAF8F3] border border-[#D4AF37]/55 shadow-sm overflow-hidden min-h-[420px] flex flex-col">
+        <div class="px-5 py-3 bg-white border-b border-[#E5DEC9] flex items-center justify-between text-xs font-mono-tech">
+          <span class="font-semibold text-[#14171C]">UBICACIÓN VERIFICADA // 19.8655° N, 99.0498° W</span>
+          <a href="https://maps.app.goo.gl/EUtYFVWKLbfp6k8S8" target="_blank" rel="noopener noreferrer" class="text-[#9E7A14] font-bold hover:underline">Abrir en Google Maps ↗</a>
+        </div>
+        <iframe
+          title="Ubicación 369 Tractopartes San Marcos Jilotzingo"
+          src="https://www.google.com/maps?q=19.8655055,-99.0498467&z=16&output=embed"
+          class="w-full flex-1 min-h-[380px] border-0"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+        ></iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER (EXTRA BOTTOM PADDING ON MOBILE FOR FLOATING ASSISTANT) -->
+  <footer class="bg-[#FAF8F3] pt-10 pb-24 sm:py-10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 flex flex-col md:flex-row items-center justify-between gap-4 text-center md:text-left text-xs font-mono-tech text-[#5A6270]">
+      <div class="flex flex-col sm:flex-row items-center gap-2 sm:gap-3">
+        <span class="px-2 py-0.5 bg-[#D4AF37] text-white font-bold">369</span>
+        <span>© 2026 <strong>III VI IX TRACTOPARTES, S.A. DE C.V.</strong> (369 TRACTOPARTES) · ATENCIÓN Y SERVICIO, TU NUEVA IMAGEN.</span>
+      </div>
+      <div class="flex flex-wrap items-center justify-center gap-3 sm:gap-4">
+        <a href="https://www.tiktok.com/@369tractopartes" target="_blank" rel="noopener noreferrer" class="hover:text-[#9E7A14] font-semibold">TikTok</a>
+        <span>•</span>
+        <a href="https://www.facebook.com/p/369-Tractopartes-100094743980685/" target="_blank" rel="noopener noreferrer" class="hover:text-[#9E7A14] font-semibold">Facebook</a>
+        <span>•</span>
+        <a href="https://wa.me/5215569089177" target="_blank" rel="noopener noreferrer" class="text-[#9E7A14] font-bold hover:underline">Ventas WhatsApp: 55 6908 9177</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- TOAST -->
+  <div id="toast" class="fixed top-20 sm:top-24 left-4 right-4 sm:left-auto sm:right-5 z-50 hidden px-4 py-3 bg-[#14171C] text-white border-l-4 border-[#D4AF37] shadow-2xl text-xs font-mono-tech items-center gap-2.5">
+    <span class="text-[#D4AF37] font-bold">✓</span>
+    <span id="toast-msg" class="truncate">Agregado a tu cotización</span>
+  </div>
+
+  <!-- SLIDE-OVER CART & QUOTE DRAWER -->
+  <div id="cart-drawer" class="fixed inset-0 z-50 hidden justify-end">
+    <div id="cart-backdrop" class="fixed inset-0 bg-[#14171C]/50 backdrop-blur-xs"></div>
+    <aside class="relative z-10 w-full max-w-md bg-white border-l border-[#D4AF37]/55 h-full flex flex-col shadow-2xl">
+      <div class="p-6 bg-[#FAF8F3] border-b border-[#E5DEC9] flex items-center justify-between">
+        <div>
+          <h2 class="font-display text-lg font-bold text-[#14171C]">Lista de Pedido &amp; Cotización</h2>
+          <p class="font-mono-tech text-[11px] text-[#8F6C0D]">Mostrador OEM + Unidades de Patio</p>
+        </div>
+        <button id="close-cart-btn" type="button" class="px-3 py-1.5 bg-white border border-[#E5DEC9] hover:border-[#D4AF37] text-xs font-mono-tech text-[#14171C] cursor-pointer">
+          Cerrar ✕
+        </button>
+      </div>
+
+      <div id="cart-items" class="flex-1 overflow-y-auto p-6 space-y-4"></div>
+
+      <div class="p-6 border-t border-[#E5DEC9] bg-[#FAF8F3] space-y-4">
+        <div class="flex justify-between items-center">
+          <span class="text-xs font-mono-tech uppercase tracking-wider text-[#5A6270]">Subtotal Piezas c/Precio</span>
+          <span id="cart-subtotal" class="font-mono-tech text-2xl font-bold text-[#9E7A14]">$0</span>
+        </div>
+        <p id="cart-heavy-note" class="hidden text-[11px] font-mono-tech text-[#8F6C0D] bg-white px-3 py-2 border border-[#D4AF37]/40">
+          * Incluye unidad(es) mayor(es) de patio sujetas a confirmación directa por WhatsApp.
+        </p>
+        <a id="whatsapp-checkout" href="#" target="_blank" rel="noopener noreferrer" class="block w-full text-center py-4 btn-gold font-semibold text-xs sm:text-sm uppercase tracking-[0.12em] rounded-xs">
+          Enviar Pedido a Ventas por WhatsApp →
+        </a>
+      </div>
+    </aside>
+  </div>
+
+  <!-- ASISTENTE TÉCNICO 369 (MOBILE BOTTOM-SHEET + DESKTOP FLOATING WIDGET) -->
+  <div class="fixed bottom-3.5 right-3.5 sm:bottom-5 sm:right-5 z-40">
+    <div id="chat-window" class="hidden fixed inset-x-3 bottom-3 h-[76vh] max-h-[520px] sm:static sm:inset-auto sm:w-[395px] sm:h-[520px] bg-white border-2 border-[#D4AF37] shadow-2xl flex-col overflow-hidden">
+      <div class="p-3.5 sm:p-4 bg-[#FAF8F3] border-b border-[#E5DEC9] flex items-center justify-between">
+        <div class="flex items-center gap-2.5">
+          <div class="w-8 h-8 rounded-full bg-[#D4AF37] text-white font-display font-bold text-xs flex items-center justify-center shrink-0">369</div>
+          <div>
+            <h3 class="font-display text-sm font-bold text-[#14171C]">Asistente Técnico 369</h3>
+            <span class="font-mono-tech text-[10px] text-emerald-700 uppercase font-semibold">● 291+ Unidades &amp; Stock OEM</span>
+          </div>
+        </div>
+        <button id="close-chat-btn" type="button" aria-label="Cerrar asistente" class="w-8 h-8 border border-[#E5DEC9] bg-white text-xs font-mono-tech text-[#5A6270] hover:text-[#14171C] cursor-pointer">✕</button>
+      </div>
+
+      <div class="px-3 py-2 bg-white border-b border-[#E5DEC9] flex gap-1.5 overflow-x-auto no-scrollbar">
+        <button type="button" data-q="4707Q" class="chat-chip shrink-0 px-2.5 py-1 bg-[#FAF8F3] border border-[#E5DEC9] hover:border-[#D4AF37] font-mono-tech text-[10px] text-[#9E7A14] font-bold cursor-pointer">Balatas 4707Q</button>
+        <button type="button" data-q="Cabina" class="chat-chip shrink-0 px-2.5 py-1 bg-[#FAF8F3] border border-[#E5DEC9] hover:border-[#D4AF37] font-mono-tech text-[10px] text-[#9E7A14] font-bold cursor-pointer">Cabinas (48)</button>
+        <button type="button" data-q="Diferencial" class="chat-chip shrink-0 px-2.5 py-1 bg-[#FAF8F3] border border-[#E5DEC9] hover:border-[#D4AF37] font-mono-tech text-[10px] text-[#9E7A14] font-bold cursor-pointer">Diferenciales (68)</button>
+        <button type="button" data-q="Motor" class="chat-chip shrink-0 px-2.5 py-1 bg-[#FAF8F3] border border-[#E5DEC9] hover:border-[#D4AF37] font-mono-tech text-[10px] text-[#9E7A14] font-bold cursor-pointer">Motores (36)</button>
+        <button type="button" data-q="¿Ofrecen crédito?" class="chat-chip shrink-0 px-2.5 py-1 bg-[#FAF8F3] border border-[#E5DEC9] hover:border-[#D4AF37] font-mono-tech text-[10px] text-[#14171C] cursor-pointer">Crédito</button>
+        <button type="button" data-q="Horarios y autopistas" class="chat-chip shrink-0 px-2.5 py-1 bg-[#FAF8F3] border border-[#E5DEC9] hover:border-[#D4AF37] font-mono-tech text-[10px] text-[#14171C] cursor-pointer">Ubicación</button>
+      </div>
+
+      <div id="chat-messages" class="flex-1 overflow-y-auto p-4 space-y-3 text-xs bg-[#FAF8F3]/50"></div>
+
+      <form id="chat-form" class="p-3 border-t border-[#E5DEC9] bg-white flex gap-2">
+        <input id="chat-input" type="text" placeholder="OEM, Cabina, Cat C15, crédito..." class="flex-1 min-w-0 px-3 py-2.5 bg-[#FAF8F3] border border-[#E5DEC9] text-base sm:text-xs text-[#14171C] focus:outline-none focus:border-[#D4AF37]" />
+        <button type="submit" class="px-4 py-2.5 btn-gold font-mono-tech text-xs font-bold uppercase cursor-pointer shrink-0">Enviar</button>
+      </form>
+    </div>
+
+    <button id="open-chat-btn" type="button" class="inline-flex items-center gap-2 px-4 py-3 sm:px-5 sm:py-3.5 btn-gold text-[11px] sm:text-xs font-mono-tech font-bold uppercase tracking-wider rounded-full shadow-xl cursor-pointer">
+      <span>💬 Asistente <span class="hidden xs:inline">Técnico</span> 369</span>
+    </button>
+  </div>
+
+  <script>
+    // =========================================================================
+    // 1. UNIFIED DATA: USER'S catalogo369.json + REAL 291-UNIT WEB INVENTORY
+    // =========================================================================
+    const HEAVY_SUMMARY = [
+      { name: "Diferenciales", count: 68, sub: "Rockwell · Eaton · Spicer", filter: "Diferenciales" },
+      { name: "Cabinas", count: 48, sub: "Freightliner · KW · Inter", filter: "Cabinas y Cortes" },
+      { name: "Ejes Delanteros", count: 42, sub: "32.5\"–35\" · Freno disco", filter: "Ejes y Mancuernas" },
+      { name: "Motores", count: 36, sub: "Cummins · Cat · Detroit", filter: "Motores y Cabezas" },
+      { name: "Cabezas Motor", count: 32, sub: "ISX15 · Paccar · DDEC", filter: "Motores y Cabezas" },
+      { name: "Cofres", count: 29, sub: "Cascadia · T800 · Volvo", filter: "Cofres" },
+      { name: "Mancuernas", count: 22, sub: "42,000 lbs · Susp. Aire", filter: "Ejes y Mancuernas" },
+      { name: "Cortes Básicos", count: 14, sub: "Con pedimento EE.UU.", filter: "Cabinas y Cortes" }
+    ];
+
+    const DATA = {
+      whatsapp: "5215569089177",
+      categorias: [
+        "Todas",
+        "Frenos de Aire",
+        "Suspensión",
+        "Filtración y Motor",
+        "Sistema Eléctrico",
+        "Tren Motriz",
+        "Cabinas y Cortes",
+        "Motores y Cabezas",
+        "Diferenciales",
+        "Ejes y Mancuernas",
+        "Cofres"
+      ],
+      productos: [
+        // --- 6 Official Counter OEM Products from catalogo369.json ---
+        {
+          id: "TP-369-01",
+          kind: "oem",
+          codigoOem: "4707Q / E-4707",
+          nombre: "Juego de Balatas Servicio Pesado 4707",
+          categoria: "Frenos de Aire",
+          compatibilidad: "Kenworth / Freightliner / International",
+          precio: 1450,
+          disponibilidad: "En existencia en mostrador",
+          svgType: "brake"
+        },
+        {
+          id: "TP-369-02",
+          kind: "oem",
+          codigoOem: "W01-358-9781",
+          nombre: "Bolsa de Aire para Suspensión Neumática",
+          categoria: "Suspensión",
+          compatibilidad: "Freightliner Cascadia / M2",
+          precio: 2380,
+          disponibilidad: "Entrega inmediata",
+          svgType: "airbag"
+        },
+        {
+          id: "TP-369-03",
+          kind: "oem",
+          codigoOem: "FF5776 / LF14000NN",
+          nombre: "Kit de Filtración Diésel Alta Eficiencia",
+          categoria: "Filtración y Motor",
+          compatibilidad: "Cummins ISX / X15",
+          precio: 1890,
+          disponibilidad: "En existencia en mostrador",
+          svgType: "filter"
+        },
+        {
+          id: "TP-369-04",
+          kind: "oem",
+          codigoOem: "KN28601 / 286171",
+          nombre: "Válvula Relevadora de Freno de Aire",
+          categoria: "Frenos de Aire",
+          compatibilidad: "Universal Tractocamión / Remolque",
+          precio: 1120,
+          disponibilidad: "Entrega inmediata",
+          svgType: "valve"
+        },
+        {
+          id: "TP-369-05",
+          kind: "oem",
+          codigoOem: "LED-HD-4X6",
+          nombre: "Unidad Faro LED Proyector Alta Potencia",
+          categoria: "Sistema Eléctrico",
+          compatibilidad: "Kenworth T660 / T800 / Peterbilt",
+          precio: 980,
+          disponibilidad: "En existencia en mostrador",
+          svgType: "led"
+        },
+        {
+          id: "TP-369-06",
+          kind: "oem",
+          codigoOem: "108925-82AM",
+          nombre: "Kit de Embrague Doble Disco Cerámico 15.5\"",
+          categoria: "Tren Motriz",
+          compatibilidad: "Transmisión Eaton Fuller 10/13/18 Vel.",
+          precio: 14800,
+          disponibilidad: "Sobre pedido / Mostrador",
+          svgType: "clutch"
+        },
+        // --- 8 Verbatim Real Heavy Units from https://369tractopartes.com ---
+        {
+          id: "IMP-CAB-08",
+          kind: "heavy",
+          codigoOem: "IMPORTACIÓN EE.UU. · 48 EN STOCK",
+          nombre: "Cabina Freightliner Equipada (Cascadia / Columbia / 2008)",
+          categoria: "Cabinas y Cortes",
+          compatibilidad: "Freightliner · Incluye eje delantero, muelles, caja dirección y defensa",
+          precio: null,
+          disponibilidad: "En patio Jilotzingo · Ver ficha",
+          svgType: "cab"
+        },
+        {
+          id: "IMP-COR-01",
+          kind: "heavy",
+          codigoOem: "CON PEDIMENTO DE IMPORTACIÓN · 14 EN STOCK",
+          nombre: "Corte Básico Freightliner Century / M2 / International",
+          categoria: "Cabinas y Cortes",
+          compatibilidad: "Freightliner / International / Kenworth / Volvo · Frente completo c/radiador y tanques",
+          precio: null,
+          disponibilidad: "Documentación con pedimento",
+          svgType: "cab"
+        },
+        {
+          id: "IMP-MOT-C15",
+          kind: "heavy",
+          codigoOem: "CATERPILLAR C13 / C15 · 36 MOTORES",
+          nombre: "Motor Caterpillar C15 500 HP / C13 400 HP (Ventilador a Clutch)",
+          categoria: "Motores y Cabezas",
+          compatibilidad: "Kenworth / Peterbilt / Freightliner · 400 a 500 HP",
+          precio: null,
+          disponibilidad: "Importado EE.UU. en patio",
+          svgType: "engine"
+        },
+        {
+          id: "IMP-MOT-ISX",
+          kind: "heavy",
+          codigoOem: "CUMMINS ISX15 / N14 / X15 · CABEZAS (32)",
+          nombre: "Motor y Cabezas Cummins ISX15 / N14 Celec / Paccar / Detroit",
+          categoria: "Motores y Cabezas",
+          compatibilidad: "Cummins / Detroit DDEC / Paccar / MaxxForce (155 a 550 HP)",
+          precio: null,
+          disponibilidad: "Con o sin servicio en patio",
+          svgType: "engine"
+        },
+        {
+          id: "IMP-DIF-EAT",
+          kind: "heavy",
+          codigoOem: "PASOS 11/37, 11/39, 12/37 · 68 UNIDADES",
+          nombre: "Diferencial Delantero / Trasero Eaton & Rockwell 42,000–46,000 lbs",
+          categoria: "Diferenciales",
+          compatibilidad: "Rockwell (31) / Eaton (14) / Spicer (9) / Meritor (3)",
+          precio: null,
+          disponibilidad: "68 unidades disponibles",
+          svgType: "diff"
+        },
+        {
+          id: "IMP-MAN-42K",
+          kind: "heavy",
+          codigoOem: "SUSPENSIÓN DE AIRE · 22 MANCUERNAS",
+          nombre: "Mancuerna Completa 42,000 lbs Suspensión Neumática (3.55 / 3.08)",
+          categoria: "Ejes y Mancuernas",
+          compatibilidad: "Meritor / Rockwell / Eaton / Spicer · Freightliner, KW, Volvo, Paccar",
+          precio: null,
+          disponibilidad: "Lista para montar en patio",
+          svgType: "axle"
+        },
+        {
+          id: "IMP-EJE-DEL",
+          kind: "heavy",
+          codigoOem: "32.5\" A 35\" · 42 EJES DELANTEROS",
+          nombre: "Eje Delantero Desmontado / Freno de Disco y Suspensión Aire",
+          categoria: "Ejes y Mancuernas",
+          compatibilidad: "Kenworth / Cascadia / M2 / Peterbilt / International / Volvo",
+          precio: null,
+          disponibilidad: "42 unidades en patio",
+          svgType: "axle"
+        },
+        {
+          id: "IMP-COF-29",
+          kind: "heavy",
+          codigoOem: "29 COFRES EN PATIO · MULTIMARCA",
+          nombre: "Cofre Completo Cascadia / Kenworth T800 / ProStar / Volvo",
+          categoria: "Cofres",
+          compatibilidad: "International (9) / Volvo (7) / Freightliner (4) / Peterbilt (4) / Kenworth",
+          precio: null,
+          disponibilidad: "Varios colores en existencia",
+          svgType: "hood"
+        }
+      ]
+    };
+
+    // Bespoke White & Gold Technical Blueprints for all 10 part types
+    function getPartIllustration(type) {
+      const bg = `
+        <defs>
+          <linearGradient id="gG" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stop-color="#E5C158"/><stop offset="100%" stop-color="#B38918"/>
+          </linearGradient>
+        </defs>
+        <g stroke="#EAE3D0" stroke-width="0.7">
+          <line x1="0" y1="40" x2="260" y2="40"/><line x1="0" y1="80" x2="260" y2="80"/><line x1="0" y1="120" x2="260" y2="120"/>
+          <line x1="65" y1="0" x2="65" y2="160"/><line x1="130" y1="0" x2="130" y2="160"/><line x1="195" y1="0" x2="195" y2="160"/>
+        </g>`;
+      const shapes = {
+        brake: `<path d="M65,120 A68,68 0 0,1 195,120" fill="none" stroke="url(#gG)" stroke-width="14" stroke-linecap="round"/><path d="M77,122 A56,56 0 0,1 183,122" fill="none" stroke="#14171C" stroke-width="5"/><circle cx="95" cy="74" r="3.5" fill="#FFF" stroke="#14171C" stroke-width="1.5"/><circle cx="130" cy="62" r="3.5" fill="#FFF" stroke="#14171C" stroke-width="1.5"/><circle cx="165" cy="74" r="3.5" fill="#FFF" stroke="#14171C" stroke-width="1.5"/>`,
+        airbag: `<rect x="92" y="26" width="76" height="12" rx="3" fill="url(#gG)" stroke="#14171C" stroke-width="1.5"/><path d="M86,38 C68,58 68,86 88,104 L172,104 C192,86 192,58 174,38 Z" fill="#14171C"/><path d="M88,70 L172,70" stroke="#D4AF37" stroke-width="2.5" stroke-dasharray="5 3"/><rect x="98" y="104" width="64" height="30" rx="4" fill="url(#gG)" stroke="#14171C" stroke-width="1.5"/>`,
+        filter: `<rect x="78" y="30" width="44" height="100" rx="6" fill="#FFF" stroke="#14171C" stroke-width="2"/><rect x="78" y="30" width="44" height="18" rx="3" fill="url(#gG)"/><line x1="86" y1="62" x2="114" y2="62" stroke="#D4AF37" stroke-width="2"/><rect x="138" y="42" width="44" height="88" rx="6" fill="#14171C"/><rect x="138" y="42" width="44" height="16" rx="3" fill="url(#gG)"/><circle cx="160" cy="88" r="11" fill="none" stroke="#D4AF37" stroke-width="2"/>`,
+        valve: `<rect x="94" y="46" width="72" height="68" rx="10" fill="#14171C"/><circle cx="130" cy="80" r="22" fill="url(#gG)" stroke="#FFF" stroke-width="2"/><circle cx="130" cy="80" r="8" fill="#14171C"/><rect x="74" y="68" width="20" height="24" rx="3" fill="url(#gG)"/><rect x="166" y="68" width="20" height="24" rx="3" fill="url(#gG)"/>`,
+        led: `<rect x="70" y="38" width="120" height="84" rx="12" fill="#14171C" stroke="url(#gG)" stroke-width="4"/><circle cx="104" cy="80" r="18" fill="#FFF" stroke="#D4AF37" stroke-width="3"/><circle cx="156" cy="80" r="18" fill="#FFF" stroke="#D4AF37" stroke-width="3"/><circle cx="104" cy="80" r="7" fill="#D4AF37"/><circle cx="156" cy="80" r="7" fill="#D4AF37"/>`,
+        clutch: `<circle cx="130" cy="80" r="50" fill="#14171C" stroke="url(#gG)" stroke-width="5"/><circle cx="130" cy="80" r="32" fill="none" stroke="#D4AF37" stroke-width="2" stroke-dasharray="8 5"/><circle cx="130" cy="80" r="15" fill="url(#gG)"/><circle cx="130" cy="80" r="6" fill="#FFF"/>`,
+        cab: `<path d="M62,118 L62,78 L98,74 L112,42 L188,42 L188,118 Z" fill="#FFF" stroke="#14171C" stroke-width="3"/><path d="M116,49 L154,49 L154,74 L105,74 Z" fill="#14171C"/><rect x="62" y="84" width="12" height="24" fill="url(#gG)"/><rect x="186" y="28" width="6" height="88" fill="url(#gG)"/><circle cx="92" cy="122" r="16" fill="#14171C" stroke="url(#gG)" stroke-width="4"/><circle cx="168" cy="122" r="16" fill="#14171C" stroke="url(#gG)" stroke-width="4"/>`,
+        engine: `<rect x="78" y="50" width="104" height="68" rx="6" fill="#14171C"/><rect x="86" y="36" width="88" height="16" rx="3" fill="url(#gG)"/><circle cx="72" cy="84" r="22" fill="none" stroke="url(#gG)" stroke-width="5"/><circle cx="72" cy="84" r="7" fill="#D4AF37"/><line x1="100" y1="68" x2="168" y2="68" stroke="#D4AF37" stroke-width="2.5"/><line x1="100" y1="84" x2="168" y2="84" stroke="#D4AF37" stroke-width="2.5"/>`,
+        diff: `<line x1="48" y1="80" x2="212" y2="80" stroke="#14171C" stroke-width="14"/><circle cx="130" cy="80" r="30" fill="url(#gG)" stroke="#14171C" stroke-width="3.5"/><circle cx="130" cy="80" r="12" fill="#14171C"/><rect x="44" y="56" width="18" height="48" rx="3" fill="url(#gG)" stroke="#14171C" stroke-width="2"/><rect x="198" y="56" width="18" height="48" rx="3" fill="url(#gG)" stroke="#14171C" stroke-width="2"/>`,
+        axle: `<line x1="50" y1="65" x2="210" y2="65" stroke="#14171C" stroke-width="10"/><line x1="50" y1="102" x2="210" y2="102" stroke="#14171C" stroke-width="10"/><circle cx="130" cy="65" r="16" fill="url(#gG)" stroke="#14171C" stroke-width="2"/><circle cx="130" cy="102" r="16" fill="url(#gG)" stroke="#14171C" stroke-width="2"/><rect x="44" y="48" width="16" height="72" rx="4" fill="#14171C" stroke="#D4AF37" stroke-width="2"/><rect x="200" y="48" width="16" height="72" rx="4" fill="#14171C" stroke="#D4AF37" stroke-width="2"/>`,
+        hood: `<path d="M64,112 L72,66 L184,52 L196,112 Z" fill="#FFF" stroke="#14171C" stroke-width="3"/><rect x="64" y="72" width="18" height="36" fill="url(#gG)" stroke="#14171C" stroke-width="1.5"/><line x1="94" y1="78" x2="178" y2="70" stroke="#D4AF37" stroke-width="3"/>`
+      };
+      return `<svg viewBox="0 0 260 160" class="w-full h-full">${bg}${shapes[type] || shapes.clutch}</svg>`;
+    }
+
+    const fmt = (n) => new Intl.NumberFormat("es-MX", { style: "currency", currency: "MXN", maximumFractionDigits: 0 }).format(n);
+
+    // =========================================================================
+    // 2. CATALOG, 8-CATEGORY SUMMARY, FILTERING & CART
+    // =========================================================================
+    let activeMode = "all";
+    let activeCat = "Todas";
+    let query = "";
+    let sortMode = "default";
+    let cart = [];
+
+    const summaryGridEl = document.getElementById("heavy-summary-grid");
+    const tabsEl = document.getElementById("category-tabs");
+    const gridEl = document.getElementById("products-grid");
+    const emptyEl = document.getElementById("empty-catalog");
+    const searchEl = document.getElementById("search-input");
+    const sortEl = document.getElementById("sort-select");
+
+    function renderHeavySummary() {
+      summaryGridEl.innerHTML = "";
+      HEAVY_SUMMARY.forEach((h) => {
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "p-3.5 bg-[#FAF8F3] border border-[#E5DEC9] hover:border-[#D4AF37] text-left transition-all cursor-pointer group";
+        btn.innerHTML = `
+          <span class="font-mono-tech text-xl font-extrabold text-[#9E7A14] group-hover:text-[#14171C] block">${h.count}</span>
+          <span class="font-display text-xs font-bold text-[#14171C] block mt-0.5 leading-tight">${h.name}</span>
+          <span class="font-mono-tech text-[9px] text-[#6E7683] block mt-1 truncate">${h.sub}</span>`;
+        btn.onclick = () => {
+          activeMode = "heavy";
+          activeCat = h.filter;
+          updateModeButtons();
+          renderTabs();
+          renderProducts();
+          document.getElementById("inventory-mode-tabs").scrollIntoView({ behavior: "smooth", block: "nearest" });
+        };
+        summaryGridEl.appendChild(btn);
+      });
+    }
+
+    function updateModeButtons() {
+      document.querySelectorAll(".mode-btn").forEach((b) => {
+        const isAct = b.dataset.mode === activeMode;
+        b.className = isAct
+          ? "mode-btn shrink-0 px-3.5 sm:px-4 py-2.5 btn-gold text-xs font-mono-tech font-bold uppercase tracking-wider cursor-pointer"
+          : "mode-btn shrink-0 px-3.5 sm:px-4 py-2.5 bg-white border border-[#E5DEC9] hover:border-[#D4AF37] text-xs font-mono-tech font-semibold uppercase tracking-wider text-[#14171C] cursor-pointer";
+      });
+    }
+
+    document.querySelectorAll(".mode-btn").forEach((b) => {
+      b.onclick = () => {
+        activeMode = b.dataset.mode;
+        activeCat = "Todas";
+        updateModeButtons();
+        renderTabs();
+        renderProducts();
+      };
+    });
+
+    function showToast(msg) {
+      const t = document.getElementById("toast");
+      document.getElementById("toast-msg").textContent = msg;
+      t.classList.remove("hidden");
+      t.classList.add("flex");
+      clearTimeout(window.__toastTimer);
+      window.__toastTimer = setTimeout(() => { t.classList.add("hidden"); t.classList.remove("flex"); }, 2400);
+    }
+
+    function renderTabs() {
+      tabsEl.innerHTML = "";
+      const visibleCats = DATA.categorias.filter((c) => {
+        if (c === "Todas") return true;
+        return DATA.productos.some((p) => (activeMode === "all" || p.kind === activeMode) && p.categoria === c);
+      });
+      visibleCats.forEach((cat) => {
+        const b = document.createElement("button");
+        b.type = "button";
+        b.textContent = cat;
+        const isAct = cat === activeCat;
+        b.className = `shrink-0 px-3.5 py-2 text-xs font-mono-tech uppercase tracking-wider border transition-all cursor-pointer ${
+          isAct ? "btn-gold border-transparent font-bold" : "bg-[#FAF8F3] text-[#4A5260] border-[#E5DEC9] hover:border-[#D4AF37] hover:text-[#14171C]"
+        }`;
+        b.onclick = () => { activeCat = cat; renderTabs(); renderProducts(); };
+        tabsEl.appendChild(b);
+      });
+    }
+
+    function renderProducts() {
+      const q = query.trim().toLowerCase();
+      let list = DATA.productos.filter((p) => {
+        if (activeMode !== "all" && p.kind !== activeMode) return false;
+        if (activeCat !== "Todas" && p.categoria !== activeCat) return false;
+        if (!q) return true;
+        return (
+          p.nombre.toLowerCase().includes(q) ||
+          p.codigoOem.toLowerCase().includes(q) ||
+          p.compatibilidad.toLowerCase().includes(q) ||
+          p.categoria.toLowerCase().includes(q) ||
+          p.id.toLowerCase().includes(q)
+        );
+      });
+
+      if (sortMode === "asc") list = [...list].sort((a, b) => (a.precio ?? 999999) - (b.precio ?? 999999));
+      if (sortMode === "desc") list = [...list].sort((a, b) => (b.precio ?? 0) - (a.precio ?? 0));
+
+      gridEl.innerHTML = "";
+      if (list.length === 0) {
+        emptyEl.classList.remove("hidden");
+        return;
+      }
+      emptyEl.classList.add("hidden");
+
+      list.forEach((p) => {
+        const isHeavy = p.kind === "heavy";
+        const card = document.createElement("article");
+        card.className = "card-luxury flex flex-col overflow-hidden";
+        card.innerHTML = `
+          <div class="relative h-44 bg-[#FAF8F3] border-b border-[#E5DEC9] p-3 flex items-center justify-center">
+            ${getPartIllustration(p.svgType)}
+            <span class="absolute top-3 left-3 px-2.5 py-1 ${isHeavy ? "bg-[#14171C] text-[#F5D778]" : "bg-white/95 text-[#14171C] border border-[#E5DEC9]"} font-mono-tech text-[10px] uppercase tracking-wider font-bold">
+              ${p.categoria}
+            </span>
+            <span class="absolute top-3 right-3 px-2 py-0.5 bg-[#D4AF37]/15 border border-[#D4AF37]/40 font-mono-tech text-[10px] text-[#8F6C0D] font-bold">
+              ${p.id}
+            </span>
+          </div>
+          <div class="p-6 flex-1 flex flex-col justify-between gap-5">
+            <div>
+              <div class="inline-block px-2.5 py-1 bg-[#FAF8F3] border border-[#D4AF37]/45 font-mono-tech text-[11px] text-[#9E7A14] font-bold mb-2.5">
+                ${isHeavy ? p.codigoOem : "OEM: " + p.codigoOem}
+              </div>
+              <h3 class="font-display text-lg font-bold text-[#14171C] leading-snug mb-2">${p.nombre}</h3>
+              <p class="text-xs text-[#5A6270] leading-relaxed"><strong class="text-[#14171C]">Aplicación:</strong> ${p.compatibilidad}</p>
+            </div>
+            <div class="pt-4 border-t border-[#E5DEC9] flex items-center justify-between gap-3">
+              <div>
+                <span class="font-mono-tech ${p.precio ? "text-2xl text-[#14171C]" : "text-sm text-[#9E7A14] uppercase"} font-bold block">
+                  ${p.precio ? fmt(p.precio) : "Cotización Directa"}
+                </span>
+                <span class="font-mono-tech text-[10px] uppercase font-semibold text-emerald-700">
+                  ● ${p.disponibilidad}
+                </span>
+              </div>
+              <button type="button" class="add-btn px-4 py-2.5 btn-gold text-xs font-mono-tech font-bold uppercase tracking-wider rounded-xs cursor-pointer">
+                ${p.precio ? "+ Agregar" : "+ Cotizar"}
+              </button>
+            </div>
+          </div>`;
+        card.querySelector(".add-btn").onclick = () => addToCart(p);
+        gridEl.appendChild(card);
+      });
+    }
+
+    searchEl.oninput = (e) => { query = e.target.value; renderProducts(); };
+    sortEl.onchange = (e) => { sortMode = e.target.value; renderProducts(); };
+    document.getElementById("reset-catalog-btn").onclick = () => {
+      activeMode = "all"; activeCat = "Todas"; query = ""; searchEl.value = "";
+      updateModeButtons(); renderTabs(); renderProducts();
+    };
+
+    document.querySelectorAll(".brand-chip").forEach((chip) => {
+      chip.onclick = () => {
+        const b = chip.dataset.brand || "";
+        query = b.includes("EATON") ? "Eaton" : b;
+        searchEl.value = query;
+        activeMode = "all";
+        activeCat = "Todas";
+        updateModeButtons();
+        renderTabs();
+        renderProducts();
+        document.getElementById("catalogo").scrollIntoView({ behavior: "smooth" });
+      };
+    });
+
+    document.getElementById("custom-part-form").onsubmit = (e) => {
+      e.preventDefault();
+      const val = document.getElementById("custom-part-input").value.trim();
+      if (!val) return;
+      const text = `Hola *369 Tractopartes*, solicito cotización y disponibilidad en tienda matriz Jilotzingo de: *${val}*.`;
+      window.open(`https://wa.me/${DATA.whatsapp}?text=${encodeURIComponent(text)}`, "_blank", "noopener,noreferrer");
+    };
+
+    // Cart Drawer
+    const drawer = document.getElementById("cart-drawer");
+    const cartItemsEl = document.getElementById("cart-items");
+    const cartCountEl = document.getElementById("cart-count");
+    const cartSubtotalEl = document.getElementById("cart-subtotal");
+    const cartHeavyNoteEl = document.getElementById("cart-heavy-note");
+    const waCheckoutEl = document.getElementById("whatsapp-checkout");
+
+    function openCart() { drawer.classList.remove("hidden"); drawer.classList.add("flex"); }
+    function closeCart() { drawer.classList.add("hidden"); drawer.classList.remove("flex"); }
+
+    function addToCart(prod) {
+      const ex = cart.find((i) => i.id === prod.id);
+      if (ex) ex.qty += 1; else cart.push({ ...prod, qty: 1 });
+      renderCart();
+      showToast(`${prod.nombre} agregada a tu lista`);
+    }
+    window.__addToCartById = (id) => {
+      const prod = DATA.productos.find((p) => p.id === id);
+      if (prod) addToCart(prod);
+    };
+
+    function renderCart() {
+      cartCountEl.textContent = cart.reduce((s, i) => s + i.qty, 0);
+      const sub = cart.reduce((s, i) => s + (i.precio || 0) * i.qty, 0);
+      const hasHeavy = cart.some((i) => !i.precio);
+      cartSubtotalEl.textContent = fmt(sub);
+      cartHeavyNoteEl.classList.toggle("hidden", !hasHeavy);
+
+      if (cart.length === 0) {
+        cartItemsEl.innerHTML = `<div class="py-16 text-center space-y-2"><p class="font-display text-base font-bold text-[#14171C]">Lista vacía</p><p class="text-xs text-[#6E7683]">Agrega refacciones OEM o unidades mayores de patio para cotizar todo en un solo mensaje de WhatsApp.</p></div>`;
+        waCheckoutEl.classList.add("opacity-50", "pointer-events-none");
+        return;
+      }
+
+      waCheckoutEl.classList.remove("opacity-50", "pointer-events-none");
+      cartItemsEl.innerHTML = "";
+      cart.forEach((item) => {
+        const row = document.createElement("div");
+        row.className = "p-4 bg-[#FAF8F3] border border-[#E5DEC9] space-y-3";
+        row.innerHTML = `
+          <div class="flex justify-between items-start gap-2">
+            <div>
+              <span class="font-mono-tech text-[10px] text-[#9E7A14] font-bold">${item.codigoOem}</span>
+              <h4 class="text-sm font-semibold text-[#14171C] leading-snug">${item.nombre}</h4>
+            </div>
+            <button type="button" class="rm-btn text-xs font-mono-tech text-[#6E7683] hover:text-red-600 cursor-pointer">✕</button>
+          </div>
+          <div class="flex justify-between items-center pt-2 border-t border-[#E5DEC9]">
+            <div class="inline-flex items-center bg-white border border-[#E5DEC9]">
+              <button type="button" class="dec w-7 h-7 font-mono-tech text-sm hover:bg-[#FAF8F3] cursor-pointer">−</button>
+              <span class="px-3 font-mono-tech text-xs font-bold">${item.qty}</span>
+              <button type="button" class="inc w-7 h-7 font-mono-tech text-sm hover:bg-[#FAF8F3] cursor-pointer">+</button>
+            </div>
+            <span class="font-mono-tech text-xs font-bold text-[#14171C]">${item.precio ? fmt(item.precio * item.qty) : "A cotizar"}</span>
+          </div>`;
+        row.querySelector(".rm-btn").onclick = () => { cart = cart.filter((i) => i.id !== item.id); renderCart(); };
+        row.querySelector(".dec").onclick = () => { item.qty -= 1; if (item.qty <= 0) cart = cart.filter((i) => i.id !== item.id); renderCart(); };
+        row.querySelector(".inc").onclick = () => { item.qty += 1; renderCart(); };
+        cartItemsEl.appendChild(row);
+      });
+
+      const lines = [
+        "Hola *369 Tractopartes* (San Marcos Jilotzingo), solicito cotización del siguiente pedido:",
+        "",
+        ...cart.map((i, idx) => `${idx + 1}. *${i.nombre}*\n   • Ref: ${i.codigoOem} (${i.id})\n   • Cantidad: ${i.qty}\n   • Importe: ${i.precio ? fmt(i.precio * i.qty) : "Confirmar precio de unidad"}`),
+        "",
+        sub > 0 ? `*Subtotal Piezas Mostrador:* ${fmt(sub)} MXN` : ""
+      ].filter(Boolean);
+      waCheckoutEl.href = `https://wa.me/${DATA.whatsapp}?text=${encodeURIComponent(lines.join("\n"))}`;
+    }
+
+    document.getElementById("open-cart-btn").onclick = openCart;
+    document.getElementById("close-cart-btn").onclick = closeCart;
+    document.getElementById("cart-backdrop").onclick = closeCart;
+
+    // =========================================================================
+    // 3. THREE.JS STUDIO ENVIRONMENT & VERBATIM OFFICIAL 369 LOGO 3D EXTRUSION
+    // =========================================================================
+    function createStudioEnvMap(renderer) {
+      const pmrem = new THREE.PMREMGenerator(renderer);
+      const envScene = new THREE.Scene();
+      envScene.background = new THREE.Color(0xfaf6ec);
+
+      const light1 = new THREE.MeshBasicMaterial({ color: 0xffffff });
+      const light2 = new THREE.MeshBasicMaterial({ color: 0xffe49c });
+      const dark = new THREE.MeshBasicMaterial({ color: 0x2a2518 });
+
+      const top = new THREE.Mesh(new THREE.PlaneGeometry(30, 30), light1);
+      top.position.set(0, 15, 0); top.rotation.x = Math.PI / 2; envScene.add(top);
+
+      const fr = new THREE.Mesh(new THREE.PlaneGeometry(24, 20), light2);
+      fr.position.set(14, 4, 12); fr.lookAt(0, 0, 0); envScene.add(fr);
+
+      const fl = new THREE.Mesh(new THREE.PlaneGeometry(24, 20), light1);
+      fl.position.set(-14, 5, 12); fl.lookAt(0, 0, 0); envScene.add(fl);
+
+      const cs = new THREE.Mesh(new THREE.PlaneGeometry(18, 25), dark);
+      cs.position.set(16, 0, -6); cs.lookAt(0, 0, 0); envScene.add(cs);
+
+      const tex = pmrem.fromScene(envScene, 0.04).texture;
+      pmrem.dispose();
+      return tex;
+    }
+
+    // Builds the EXACT Official 369tractopartes.com SVG Logo (viewBox="46 56 408 344", center 250, 264) in 3D!
+    function buildOfficial369Logo3D(materials) {
+      const { goldMat, whiteMat, obsidianMat } = materials;
+      const root = new THREE.Group();
+      const S = 0.0175; // Converts SVG units centered at (250, 264) to 3D units
+
+      const tx = (sx) => (sx - 250) * S;
+      const ty = (sy) => -(sy - 264) * S;
+
+      const barSettings = {
+        depth: 0.42,
+        bevelEnabled: true,
+        bevelThickness: 0.065,
+        bevelSize: 0.05,
+        bevelSegments: 3
+      };
+
+      // Extrude a single straight SVG stroke segment (sx1,sy1)->(sx2,sy2) with exact SVG strokeWidth
+      function addStrokeSegment(grp, sx1, sy1, sx2, sy2, svgW, settings, mat) {
+        const x1 = tx(sx1), y1 = ty(sy1), x2 = tx(sx2), y2 = ty(sy2);
+        const dx = x2 - x1, dy = y2 - y1;
+        const len = Math.hypot(dx, dy);
+        const ang = Math.atan2(dy, dx);
+        const hw = (svgW * S) / 2;
+        const sh = new THREE.Shape();
+        sh.moveTo(-hw * 0.3, -hw);
+        sh.lineTo(len + hw * 0.3, -hw);
+        sh.lineTo(len + hw * 0.3, hw);
+        sh.lineTo(-hw * 0.3, hw);
+        sh.closePath();
+        const g = new THREE.ExtrudeGeometry(sh, settings);
+        g.translate(0, 0, -settings.depth / 2);
+        const m = new THREE.Mesh(g, mat);
+        m.position.set(x1, y1, 0);
+        m.rotation.z = ang;
+        grp.add(m);
+      }
+
+      // 1) Exact Official Outer Triangle Stroke Segments from https://369tractopartes.com
+      // lg-top: M177 160 -> 230 68 | M323 160 -> 270 68 | M212 160 -> 250 96 -> 288 160
+      addStrokeSegment(root, 177, 160, 230, 68, 13.5, barSettings, goldMat);
+      addStrokeSegment(root, 323, 160, 270, 68, 13.5, barSettings, goldMat);
+      addStrokeSegment(root, 212, 160, 250, 96, 13.0, barSettings, goldMat);
+      addStrokeSegment(root, 250, 96, 288, 160, 13.0, barSettings, goldMat);
+
+      // lg-left: M118 255 -> 62 353 | M136 286 -> 97 352.5 -> 174 352.5 | M82 384 -> 188 384
+      addStrokeSegment(root, 118, 255, 62, 353, 13.5, barSettings, goldMat);
+      addStrokeSegment(root, 136, 286, 97, 352.5, 13.0, barSettings, goldMat);
+      addStrokeSegment(root, 97, 352.5, 174, 352.5, 13.0, barSettings, goldMat);
+      addStrokeSegment(root, 82, 384, 188, 384, 13.5, barSettings, goldMat);
+
+      // lg-right: M382 255 -> 438 353 | M364 286 -> 403 352.5 -> 326 352.5 | M418 384 -> 312 384
+      addStrokeSegment(root, 382, 255, 438, 353, 13.5, barSettings, goldMat);
+      addStrokeSegment(root, 364, 286, 403, 352.5, 13.0, barSettings, goldMat);
+      addStrokeSegment(root, 403, 352.5, 326, 352.5, 13.0, barSettings, goldMat);
+      addStrokeSegment(root, 418, 384, 312, 384, 13.5, barSettings, goldMat);
+
+      // 2) Official lg-ring: circle cx="250" cy="264" r="95"
+      const ringShape = new THREE.Shape();
+      ringShape.absarc(0, 0, 99.5 * S, 0, Math.PI * 2, false);
+      const ringHole = new THREE.Path();
+      ringHole.absarc(0, 0, 90.5 * S, 0, Math.PI * 2, true);
+      ringShape.holes.push(ringHole);
+      const ringGeom = new THREE.ExtrudeGeometry(ringShape, barSettings);
+      ringGeom.translate(0, 0, -barSettings.depth / 2);
+      root.add(new THREE.Mesh(ringGeom, goldMat));
+
+      // 3) Official lg-disc: circle cx="250" cy="264" r="65" (Gold Medallion + Porcelain Core + Shared-Loop 369!)
+      const discShape = new THREE.Shape();
+      discShape.absarc(0, 0, 65 * S, 0, Math.PI * 2, false);
+      const discGeom = new THREE.ExtrudeGeometry(discShape, {
+        depth: 0.34,
+        bevelEnabled: true,
+        bevelThickness: 0.05,
+        bevelSize: 0.04,
+        bevelSegments: 3
+      });
+      discGeom.translate(0, 0, -0.17);
+      root.add(new THREE.Mesh(discGeom, goldMat));
+
+      // Raised White/Obsidian Relief of the Official Shared-Loop "369" Mask on Front & Back!
+      // Mask paths from official SVG:
+      // - Shared 6/9 circle: cx="265" cy="261" r="19" stroke-width="13.5"
+      // - 6 upper stem: M246.5 255 -> 283.5 191
+      // - 9 lower stem: M283.5 267 -> 244 335.5
+      // - 3 double arc: M216 243 A13 12 0 1 1 233 262 A13.5 12.5 0 1 1 214.5 281.5
+      function buildOfficial369Relief(isBack) {
+        const side = new THREE.Group();
+        const reliefSettings = { depth: 0.12, bevelEnabled: true, bevelThickness: 0.02, bevelSize: 0.015, bevelSegments: 2 };
+
+        // Shared 6/9 Circle (cx=265, cy=261, r=19, stroke=13.5)
+        const c69 = new THREE.Shape();
+        c69.absarc(tx(265), ty(261), (19 + 6.5) * S, 0, Math.PI * 2, false);
+        const h69 = new THREE.Path();
+        h69.absarc(tx(265), ty(261), (19 - 6.5) * S, 0, Math.PI * 2, true);
+        c69.holes.push(h69);
+        const g69 = new THREE.ExtrudeGeometry(c69, reliefSettings);
+        side.add(new THREE.Mesh(g69, whiteMat));
+
+        // 6 Upper Diagonal Stem & 9 Lower Diagonal Stem
+        addStrokeSegment(side, 246.5, 255, 283.5, 191, 13.0, reliefSettings, whiteMat);
+        addStrokeSegment(side, 283.5, 267, 244, 335.5, 13.0, reliefSettings, whiteMat);
+        // Shift segments forward to match g69 z=[0..depth]
+        side.children.slice(1).forEach((ch) => { ch.position.z = reliefSettings.depth / 2; });
+
+        // Digit 3: Top & Bottom Arcs matching M216 243 A13 12 0 1 1 233 262 A13.5 12.5 0 1 1 214.5 281.5
+        function make3Arc(cxSvg, cySvg, rSvg, a0, a1) {
+          const sh = new THREE.Shape();
+          sh.absarc(tx(cxSvg), ty(cySvg), (rSvg + 6.2) * S, a0, a1, false);
+          sh.absarc(tx(cxSvg), ty(cySvg), (rSvg - 6.2) * S, a1, a0, true);
+          sh.closePath();
+          return new THREE.Mesh(new THREE.ExtrudeGeometry(sh, reliefSettings), obsidianMat);
+        }
+        side.add(make3Arc(226, 251.5, 12.5, -Math.PI * 0.55, Math.PI * 0.85));
+        side.add(make3Arc(225.5, 273.5, 13.0, -Math.PI * 0.88, Math.PI * 0.55));
+
+        if (!isBack) {
+          side.position.z = 0.21;
+        } else {
+          side.scale.x = -1;
+          side.position.z = -0.21 - reliefSettings.depth;
+        }
+        return side;
+      }
+
+      root.add(buildOfficial369Relief(false));
+      root.add(buildOfficial369Relief(true));
+
+      // Center vertically in bounding box
+      root.position.y = -0.35;
+      return root;
+    }
+
+    // =========================================================================
+    // 4. HERO 3D SCENE (OFFICIAL ROTATING LOGO)
+    // =========================================================================
+    function initHero3D() {
+      const container = document.getElementById("hero-3d-canvas");
+      if (!container) return;
+
+      const w = container.clientWidth || 540;
+      const h = container.clientHeight || 480;
+
+      const scene = new THREE.Scene();
+      const initAspect = w / h;
+      const camera = new THREE.PerspectiveCamera(35, initAspect, 0.1, 100);
+      camera.position.set(0, 0.05, initAspect < 1.05 ? 13.0 * (1.06 / Math.max(initAspect, 0.62)) : 13.0);
+
+      const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true });
+      renderer.setSize(w, h);
+      renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+      renderer.toneMapping = THREE.ACESFilmicToneMapping;
+      renderer.toneMappingExposure = 1.15;
+      container.appendChild(renderer.domElement);
+
+      scene.environment = createStudioEnvMap(renderer);
+      scene.add(new THREE.AmbientLight(0xffffff, 0.82));
+
+      const keyLight = new THREE.DirectionalLight(0xfff3d1, 2.2);
+      keyLight.position.set(6, 9, 10);
+      scene.add(keyLight);
+
+      const rimGold = new THREE.PointLight(0xd4af37, 2.8, 25);
+      rimGold.position.set(-6, -4, 6);
+      scene.add(rimGold);
+
+      const materials = {
+        goldMat: new THREE.MeshStandardMaterial({ color: 0xd4af37, metalness: 0.92, roughness: 0.17 }),
+        whiteMat: new THREE.MeshStandardMaterial({ color: 0xffffff, metalness: 0.06, roughness: 0.14 }),
+        obsidianMat: new THREE.MeshStandardMaterial({ color: 0x161920, metalness: 0.72, roughness: 0.25 })
+      };
+
+      const stageGroup = new THREE.Group();
+      scene.add(stageGroup);
+      stageGroup.add(buildOfficial369Logo3D(materials));
+
+      const haloMesh = new THREE.Mesh(
+        new THREE.TorusGeometry(4.1, 0.018, 12, 96),
+        new THREE.MeshBasicMaterial({ color: 0xc59b27, transparent: true, opacity: 0.42 })
+      );
+      scene.add(haloMesh);
+
+      let autoSpin = true;
+      let isDragging = false;
+      let prevX = 0;
+      let spinAngle = 0.28;
+      let mouseY = 0;
+
+      const spinBtn = document.getElementById("toggle-logo-spin");
+      spinBtn.onclick = () => {
+        autoSpin = !autoSpin;
+        spinBtn.textContent = `Giro 360°: ${autoSpin ? "ON" : "PAUSA"}`;
+      };
+
+      container.addEventListener("pointerdown", (e) => { isDragging = true; prevX = e.clientX; });
+      window.addEventListener("pointerup", () => { isDragging = false; });
+      window.addEventListener("pointermove", (e) => {
+        const rect = container.getBoundingClientRect();
+        mouseY = -(((e.clientY - rect.top) / (rect.height || 1)) * 2 - 1);
+        if (isDragging) { spinAngle += (e.clientX - prevX) * 0.012; prevX = e.clientX; }
+      });
+
+      new ResizeObserver(() => {
+        const nw = container.clientWidth, nh = container.clientHeight;
+        if (!nw || !nh) return;
+        const asp = nw / nh;
+        camera.aspect = asp;
+        camera.position.z = asp < 1.05 ? 13.0 * (1.06 / Math.max(asp, 0.62)) : 13.0;
+        camera.updateProjectionMatrix();
+        renderer.setSize(nw, nh);
+      }).observe(container);
+
+      const clock = new THREE.Clock();
+      (function animate() {
+        requestAnimationFrame(animate);
+        const dt = clock.getDelta();
+        const elapsed = clock.getElapsedTime();
+        if (autoSpin && !isDragging) spinAngle += dt * 0.72;
+
+        stageGroup.rotation.y += (spinAngle - stageGroup.rotation.y) * 0.1;
+        const targetTiltX = THREE.MathUtils.clamp(-mouseY * 0.2, -0.28, 0.28);
+        stageGroup.rotation.x += (targetTiltX - stageGroup.rotation.x) * 0.06;
+        stageGroup.position.y = Math.sin(elapsed * 1.4) * 0.1;
+
+        haloMesh.rotation.x = Math.PI * 0.38 + Math.sin(elapsed * 0.5) * 0.08;
+        haloMesh.rotation.y = elapsed * 0.18;
+
+        renderer.render(scene, camera);
+      })();
+    }
+
+    // =========================================================================
+    // 5. 3D ARCHITECTURAL MODEL OF THE 369 TRACTOPARTES HEADQUARTERS (291 UNITS)
+    // =========================================================================
+    const SITE_ZONES = [
+      {
+        id: "fachada",
+        num: "01",
+        shortLabel: "Fachada 369",
+        title: "Fachada Insignia & Emblema Oficial 369",
+        tag: "ZONA 01 // EMILIANO ZAPATA MZ. 036",
+        desc: "Muro arquitectónico con el emblema oficial 369 Tractopartes ('Atención y servicio, tu nueva imagen'), jardinera e iluminación cálida.",
+        pos3D: new THREE.Vector3(-7.5, 5.4, 5.2),
+        camPos: new THREE.Vector3(-9.2, 5.0, 15.2),
+        lookAt: new THREE.Vector3(-7.2, 2.6, 4.5)
+      },
+      {
+        id: "mostrador",
+        num: "02",
+        shortLabel: "Mostrador OEM",
+        title: "Mostrador de Atención & Asesoría Técnica",
+        tag: "ZONA 02 // ALTA ROTACIÓN & CRÉDITO",
+        desc: "Entrega al instante de balatas 4707Q, bolsas de aire, filtración Cummins, faros LED, válvulas y embragues Eaton, con asesoría especializada.",
+        pos3D: new THREE.Vector3(0.4, 4.8, 1.2),
+        camPos: new THREE.Vector3(1.8, 5.6, 14.2),
+        lookAt: new THREE.Vector3(0.4, 2.1, 0.8)
+      },
+      {
+        id: "ejes",
+        num: "03",
+        shortLabel: "Naves Tren Motriz (198)",
+        title: "Naves de Diferenciales (68), Ejes (42) y Motores (36)",
+        tag: "ZONA 03 // IMPORTACIÓN DIRECTA EE.UU.",
+        desc: "68 diferenciales Rockwell/Eaton/Spicer (pasos 11/37, 11/39), 42 ejes delanteros, 22 mancuernas, 36 motores Cummins/Cat/Detroit y 32 cabezas.",
+        pos3D: new THREE.Vector3(-5.2, 4.6, -5.6),
+        camPos: new THREE.Vector3(-13.5, 7.8, 1.5),
+        lookAt: new THREE.Vector3(-5.2, 1.8, -5.6)
+      },
+      {
+        id: "patio",
+        num: "04",
+        shortLabel: "Patio Cabinas & Cortes (91)",
+        title: "Patio de Cabinas (48), Cortes c/Pedimento (14) y Cofres (29)",
+        tag: "ZONA 04 // A MINUTOS DE 3 AUTOPISTAS",
+        desc: "Maniobra con montacargas para cabinas equipadas y cortes básicos con pedimento de importación. Salida rápida a México–Pachuca, Circuito y Arco Norte.",
+        pos3D: new THREE.Vector3(7.6, 4.2, -1.2),
+        camPos: new THREE.Vector3(15.5, 7.2, 10.5),
+        lookAt: new THREE.Vector3(6.2, 1.8, -1.8)
+      }
+    ];
+
+    const AERIAL_VIEW = {
+      camPos: new THREE.Vector3(16.5, 11.5, 18.5),
+      lookAt: new THREE.Vector3(0, 1.8, -1.0)
+    };
+
+    function initSiteModel3D() {
+      const container = document.getElementById("tour-3d-canvas");
+      const pinsLayer = document.getElementById("tour-projected-pins");
+      const tabsLayer = document.getElementById("tour-camera-tabs");
+      const cardEl = document.getElementById("hotspot-card");
+      if (!container) return;
+
+      const w = container.clientWidth || 1000;
+      const h = container.clientHeight || 560;
+
+      const scene = new THREE.Scene();
+      scene.background = new THREE.Color(0xf6f3eb);
+      scene.fog = new THREE.Fog(0xf6f3eb, 28, 58);
+
+      const initSiteAspect = w / h;
+      const camera = new THREE.PerspectiveCamera(initSiteAspect < 1.05 ? 54 : 42, initSiteAspect, 0.1, 150);
+      camera.position.copy(AERIAL_VIEW.camPos);
+
+      const renderer = new THREE.WebGLRenderer({ antialias: true });
+      renderer.setSize(w, h);
+      renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+      renderer.shadowMap.enabled = true;
+      renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+      renderer.toneMapping = THREE.ACESFilmicToneMapping;
+      renderer.toneMappingExposure = 1.08;
+      container.appendChild(renderer.domElement);
+
+      scene.environment = createStudioEnvMap(renderer);
+      scene.add(new THREE.HemisphereLight(0xffffff, 0xe8dfc8, 0.95));
+
+      const sun = new THREE.DirectionalLight(0xfff8e7, 1.85);
+      sun.position.set(16, 24, 18);
+      sun.castShadow = true;
+      sun.shadow.mapSize.set(2048, 2048);
+      sun.shadow.camera.left = -22; sun.shadow.camera.right = 22;
+      sun.shadow.camera.top = 22; sun.shadow.camera.bottom = -22;
+      sun.shadow.bias = -0.0005;
+      scene.add(sun);
+
+      const matWhiteWall = new THREE.MeshStandardMaterial({ color: 0xffffff, roughness: 0.35, metalness: 0.05 });
+      const matYardConcrete = new THREE.MeshStandardMaterial({ color: 0xe3ddd0, roughness: 0.8 });
+      const matAsphaltRoad = new THREE.MeshStandardMaterial({ color: 0x2b3038, roughness: 0.75 });
+      const matObsidian = new THREE.MeshStandardMaterial({ color: 0x15181f, roughness: 0.35, metalness: 0.4 });
+      const matGold = new THREE.MeshStandardMaterial({ color: 0xd4af37, metalness: 0.88, roughness: 0.2 });
+      const matSteel = new THREE.MeshStandardMaterial({ color: 0x646d7a, metalness: 0.75, roughness: 0.32 });
+      const matGlass = new THREE.MeshStandardMaterial({ color: 0xdbeafe, metalness: 0.3, roughness: 0.1, transparent: true, opacity: 0.52 });
+      const matGreenery = new THREE.MeshStandardMaterial({ color: 0x4d7c43, roughness: 0.8 });
+      const matStone = new THREE.MeshStandardMaterial({ color: 0x8d887c, roughness: 0.9 });
+
+      const facility = new THREE.Group();
+      scene.add(facility);
+
+      const cadEdgeMat = new THREE.LineBasicMaterial({ color: 0xc59b27, transparent: true, opacity: 0.45 });
+      function addArchEdges(mesh) {
+        mesh.add(new THREE.LineSegments(new THREE.EdgesGeometry(mesh.geometry), cadEdgeMat));
+        return mesh;
+      }
+
+      function makeSignBanner(bgHex, borderHex, mainText, subText, mainColor, subColor) {
+        const cv = document.createElement("canvas");
+        cv.width = 512; cv.height = 128;
+        const ctx = cv.getContext("2d");
+        ctx.fillStyle = bgHex; ctx.fillRect(0, 0, 512, 128);
+        ctx.strokeStyle = borderHex; ctx.lineWidth = 6; ctx.strokeRect(4, 4, 504, 120);
+        ctx.fillStyle = mainColor; ctx.font = "800 38px Cinzel, Georgia, serif"; ctx.textAlign = "center";
+        ctx.fillText(mainText, 256, subText ? 58 : 76);
+        if (subText) {
+          ctx.fillStyle = subColor; ctx.font = "700 21px monospace";
+          ctx.fillText(subText, 256, 98);
+        }
+        const tex = new THREE.CanvasTexture(cv);
+        tex.anisotropy = 4;
+        return new THREE.MeshBasicMaterial({ map: tex });
+      }
+
+      // Base Plinth & Patio
+      const basePlinth = new THREE.Mesh(new THREE.BoxGeometry(30, 0.5, 24), matWhiteWall);
+      basePlinth.position.set(0, -0.25, 0); basePlinth.receiveShadow = true; facility.add(basePlinth);
+
+      const goldTrim = new THREE.Mesh(new THREE.BoxGeometry(30.2, 0.1, 24.2), matGold);
+      goldTrim.position.set(0, -0.45, 0); facility.add(goldTrim);
+
+      const yardPad = new THREE.Mesh(new THREE.BoxGeometry(27, 0.08, 17), matYardConcrete);
+      yardPad.position.set(0, 0.04, -1.8); yardPad.receiveShadow = true; facility.add(yardPad);
+
+      const archGrid = new THREE.GridHelper(27, 27, 0xc59b27, 0xd8d0be);
+      archGrid.position.set(0, 0.09, -1.8); facility.add(archGrid);
+
+      const road = new THREE.Mesh(new THREE.BoxGeometry(30, 0.1, 4.2), matAsphaltRoad);
+      road.position.set(0, 0.05, 9.2); road.receiveShadow = true; facility.add(road);
+      for (let x = -12; x <= 12; x += 4) {
+        const dash = new THREE.Mesh(new THREE.BoxGeometry(1.8, 0.12, 0.16), matGold);
+        dash.position.set(x, 0.06, 9.2); facility.add(dash);
+      }
+
+      // Zone 1: Monument Facade Wall with Official 3D 369 Logo
+      const monument = new THREE.Group();
+      monument.position.set(-7.5, 0, 5.2);
+      const blackWall = new THREE.Mesh(new THREE.BoxGeometry(6.6, 5.0, 0.55), matObsidian);
+      blackWall.position.set(0, 2.5, 0); blackWall.castShadow = true; monument.add(blackWall);
+
+      const wallCrown = new THREE.Mesh(new THREE.BoxGeometry(6.7, 0.16, 0.65), matGold);
+      wallCrown.position.set(0, 5.02, 0); monument.add(wallCrown);
+
+      const wallEmblem = buildOfficial369Logo3D({ goldMat: matGold, whiteMat: matWhiteWall, obsidianMat: matObsidian });
+      wallEmblem.scale.set(0.30, 0.30, 0.25);
+      wallEmblem.position.set(0, 2.65, 0.32);
+      monument.add(wallEmblem);
+
+      const wallSign = new THREE.Mesh(
+        new THREE.PlaneGeometry(5.5, 0.85),
+        makeSignBanner("#15181F", "#D4AF37", "369 TRACTOPARTES", "ATENCIÓN Y SERVICIO · TU NUEVA IMAGEN", "#E5C158", "#FFFFFF")
+      );
+      wallSign.position.set(0, 4.35, 0.29);
+      monument.add(wallSign);
+
+      const planter = new THREE.Mesh(new THREE.BoxGeometry(6.8, 0.55, 1.1), matStone);
+      planter.position.set(0, 0.28, 0.45); planter.castShadow = true; monument.add(planter);
+      [-2.4, -1.2, 0, 1.2, 2.4].forEach((bx) => {
+        const bush = new THREE.Mesh(new THREE.DodecahedronGeometry(0.42, 0), matGreenery);
+        bush.position.set(bx, 0.72, 0.52); bush.castShadow = true; monument.add(bush);
+      });
+      facility.add(monument);
+
+      // Zone 2: White & Gold Showroom
+      const showroom = new THREE.Group();
+      showroom.position.set(0.4, 0, 0.8);
+      const mainBldg = addArchEdges(new THREE.Mesh(new THREE.BoxGeometry(7.6, 4.2, 5.6), matWhiteWall));
+      mainBldg.position.set(0, 2.1, 0); mainBldg.castShadow = true; mainBldg.receiveShadow = true; showroom.add(mainBldg);
+
+      const fascia = new THREE.Mesh(new THREE.BoxGeometry(7.85, 0.42, 5.85), matGold);
+      fascia.position.set(0, 4.15, 0); showroom.add(fascia);
+
+      const showroomSign = new THREE.Mesh(
+        new THREE.PlaneGeometry(5.4, 0.9),
+        makeSignBanner("#FFFFFF", "#D4AF37", "MOSTRADOR 369", "ASESORÍA TÉCNICA · CRÉDITO · OEM", "#14171C", "#9E7A14")
+      );
+      showroomSign.position.set(0, 3.45, 2.82); showroom.add(showroomSign);
+
+      const glassFront = new THREE.Mesh(new THREE.BoxGeometry(5.6, 2.7, 0.12), matGlass);
+      glassFront.position.set(0, 1.45, 2.82); showroom.add(glassFront);
+
+      const counterDesk = new THREE.Mesh(new THREE.BoxGeometry(4.2, 1.05, 0.9), matObsidian);
+      counterDesk.position.set(0, 0.55, 1.2); showroom.add(counterDesk);
+      facility.add(showroom);
+
+      // Zone 3: Covered Drivetrain & Differential Bays (198 Units)
+      const bayGroup = new THREE.Group();
+      bayGroup.position.set(-5.2, 0, -5.6);
+      const canopyRoof = new THREE.Mesh(new THREE.BoxGeometry(11.5, 0.22, 6.2), matObsidian);
+      canopyRoof.position.set(0, 4.1, 0); canopyRoof.castShadow = true; bayGroup.add(canopyRoof);
+      const canopyGold = new THREE.Mesh(new THREE.BoxGeometry(11.6, 0.12, 6.3), matGold);
+      canopyGold.position.set(0, 4.22, 0); bayGroup.add(canopyGold);
+
+      [-5.2, 0, 5.2].forEach((cx) => {
+        [-2.7, 2.7].forEach((cz) => {
+          const col = new THREE.Mesh(new THREE.BoxGeometry(0.28, 4.1, 0.28), matSteel);
+          col.position.set(cx, 2.05, cz); col.castShadow = true; bayGroup.add(col);
+        });
+      });
+
+      function makeHeavyAxle() {
+        const ax = new THREE.Group();
+        const shaft = new THREE.Mesh(new THREE.CylinderGeometry(0.14, 0.14, 2.6, 16), matObsidian);
+        shaft.rotation.z = Math.PI / 2; ax.add(shaft);
+        ax.add(new THREE.Mesh(new THREE.SphereGeometry(0.36, 16, 16), matSteel));
+        [-1.15, 1.15].forEach((hx) => {
+          const drum = new THREE.Mesh(new THREE.CylinderGeometry(0.38, 0.38, 0.36, 20), matGold);
+          drum.rotation.z = Math.PI / 2; drum.position.x = hx; drum.castShadow = true; ax.add(drum);
+        });
+        return ax;
+      }
+      [-3.2, 0, 3.2].forEach((axX) => {
+        const a1 = makeHeavyAxle(); a1.position.set(axX, 0.42, 0.8); bayGroup.add(a1);
+        const a2 = makeHeavyAxle(); a2.position.set(axX, 0.42, -0.8); bayGroup.add(a2);
+      });
+
+      [-3.4, 0, 3.4].forEach((rx) => {
+        const rack = addArchEdges(new THREE.Mesh(new THREE.BoxGeometry(2.6, 2.8, 0.9), matWhiteWall));
+        rack.position.set(rx, 1.4, -2.1); rack.castShadow = true; bayGroup.add(rack);
+      });
+      facility.add(bayGroup);
+
+      // Perimeter Walls & Semi-Truck + Forklift + Spare Cabs
+      const backWall = addArchEdges(new THREE.Mesh(new THREE.BoxGeometry(27, 2.8, 0.35), matWhiteWall));
+      backWall.position.set(0, 1.4, -10.2); facility.add(backWall);
+
+      const backWallBanner = new THREE.Mesh(
+        new THREE.PlaneGeometry(11.0, 1.55),
+        makeSignBanner("#FFFFFF", "#D4AF37", "GRUPO 369 · 291 UNIDADES EE.UU.", "EATON  ·  SPICER  ·  ROCKWELL  ·  CUMMINS", "#14171C", "#9E7A14")
+      );
+      backWallBanner.position.set(6.2, 1.55, -9.98);
+      facility.add(backWallBanner);
+
+      const eastWall = addArchEdges(new THREE.Mesh(new THREE.BoxGeometry(0.35, 2.8, 17), matWhiteWall));
+      eastWall.position.set(13.4, 1.4, -1.8); facility.add(eastWall);
+      const eastStripe = new THREE.Mesh(new THREE.BoxGeometry(0.42, 0.25, 16.8), matGold);
+      eastStripe.position.set(13.4, 2.45, -1.8); facility.add(eastStripe);
+
+      // Semi-Truck
+      function buildSemiTruck() {
+        const truck = new THREE.Group();
+        const chassis = new THREE.Mesh(new THREE.BoxGeometry(2.1, 0.35, 7.6), matObsidian);
+        chassis.position.set(0, 0.65, 0); truck.add(chassis);
+        const hood = addArchEdges(new THREE.Mesh(new THREE.BoxGeometry(2.15, 1.25, 2.3), matWhiteWall));
+        hood.position.set(0, 1.45, 2.4); hood.castShadow = true; truck.add(hood);
+        const grille = new THREE.Mesh(new THREE.BoxGeometry(1.35, 0.95, 0.1), matGold);
+        grille.position.set(0, 1.42, 3.56); truck.add(grille);
+        const cab = addArchEdges(new THREE.Mesh(new THREE.BoxGeometry(2.35, 2.35, 2.8), matWhiteWall));
+        cab.position.set(0, 2.0, -0.1); cab.castShadow = true; truck.add(cab);
+        const fairing = new THREE.Mesh(new THREE.BoxGeometry(2.3, 0.55, 1.9), matGold);
+        fairing.position.set(0, 3.38, -0.3); truck.add(fairing);
+        const ws = new THREE.Mesh(new THREE.BoxGeometry(2.05, 0.78, 0.1), matObsidian);
+        ws.position.set(0, 2.35, 1.32); truck.add(ws);
+        [-1.22, 1.22].forEach((sx) => {
+          const stack = new THREE.Mesh(new THREE.CylinderGeometry(0.09, 0.09, 2.8, 12), matGold);
+          stack.position.set(sx, 2.3, -0.5); truck.add(stack);
+          const tank = new THREE.Mesh(new THREE.CylinderGeometry(0.32, 0.32, 1.8, 16), matSteel);
+          tank.rotation.x = Math.PI / 2; tank.position.set(sx * 0.9, 0.78, 0.3); truck.add(tank);
+        });
+        [2.6, -1.6, -2.9].forEach((wz) => {
+          [-1.12, 1.12].forEach((wx) => {
+            const tire = new THREE.Mesh(new THREE.CylinderGeometry(0.52, 0.52, 0.38, 20), matObsidian);
+            tire.rotation.z = Math.PI / 2; tire.position.set(wx, 0.52, wz); tire.castShadow = true; truck.add(tire);
+            const rim = new THREE.Mesh(new THREE.CylinderGeometry(0.28, 0.28, 0.4, 16), matGold);
+            rim.rotation.z = Math.PI / 2; rim.position.set(wx, 0.52, wz); truck.add(rim);
+          });
+        });
+        return truck;
+      }
+
+      const semi = buildSemiTruck();
+      semi.position.set(7.8, 0, -0.8);
+      semi.rotation.y = -0.32;
+      facility.add(semi);
+
+      // Forklift
+      const fl = new THREE.Group();
+      const flBody = new THREE.Mesh(new THREE.BoxGeometry(1.25, 0.95, 1.9), matGold);
+      flBody.position.set(0, 0.65, 0); flBody.castShadow = true; fl.add(flBody);
+      [-0.38, 0.38].forEach((mx) => {
+        const mast = new THREE.Mesh(new THREE.BoxGeometry(0.1, 2.3, 0.12), matObsidian);
+        mast.position.set(mx, 1.25, 1.02); fl.add(mast);
+        const fork = new THREE.Mesh(new THREE.BoxGeometry(0.12, 0.06, 1.1), matSteel);
+        fork.position.set(mx, 0.25, 1.55); fl.add(fork);
+      });
+      fl.position.set(3.4, 0, -5.2);
+      fl.rotation.y = 0.45;
+      facility.add(fl);
+
+      // Orbit & Fly-To Controls
+      let activeZone = SITE_ZONES[0];
+      let targetLookAt = AERIAL_VIEW.lookAt.clone();
+      let currentLookAt = AERIAL_VIEW.lookAt.clone();
+      let spherical = new THREE.Spherical().setFromVector3(AERIAL_VIEW.camPos.clone().sub(AERIAL_VIEW.lookAt));
+      let targetSpherical = spherical.clone();
+      let autoOrbit = true;
+      let dragging = false;
+      let lastX = 0, lastY = 0;
+
+      const pinEls = [];
+      function focusZone(zone) {
+        activeZone = zone;
+        autoOrbit = false;
+        document.getElementById("tour-auto-orbit").className = "px-2.5 py-2 bg-[#14171C] text-white font-mono-tech text-[10px] font-bold uppercase tracking-wider shadow-xs cursor-pointer";
+        targetLookAt.copy(zone.lookAt);
+        targetSpherical.setFromVector3(zone.camPos.clone().sub(zone.lookAt));
+        renderZoneUI();
+      }
+
+      function resetAerial() {
+        autoOrbit = true;
+        document.getElementById("tour-auto-orbit").className = "px-2.5 py-2 bg-[#D4AF37] text-white font-mono-tech text-[10px] font-bold uppercase tracking-wider shadow-xs cursor-pointer";
+        targetLookAt.copy(AERIAL_VIEW.lookAt);
+        targetSpherical.setFromVector3(AERIAL_VIEW.camPos.clone().sub(AERIAL_VIEW.lookAt));
+      }
+
+      function renderZoneUI() {
+        tabsLayer.innerHTML = "";
+        SITE_ZONES.forEach((z) => {
+          const isAct = activeZone && activeZone.id === z.id;
+          const btn = document.createElement("button");
+          btn.type = "button";
+          btn.className = `shrink-0 px-3.5 py-2 text-xs font-mono-tech uppercase tracking-wider border transition-all cursor-pointer ${
+            isAct ? "btn-gold border-transparent font-bold" : "bg-white text-[#4A5260] border-[#E5DEC9] hover:border-[#D4AF37] hover:text-[#14171C]"
+          }`;
+          btn.textContent = `${z.num} · ${z.shortLabel}`;
+          btn.onclick = () => focusZone(z);
+          tabsLayer.appendChild(btn);
+        });
+
+        cardEl.innerHTML = `
+          <div class="flex items-center justify-between gap-2 mb-1">
+            <span class="font-mono-tech text-[10px] font-bold uppercase tracking-widest text-[#9E7A14]">${activeZone.tag}</span>
+            <span class="px-2 py-0.5 bg-[#FAF8F3] border border-[#D4AF37]/40 font-mono-tech text-[10px] font-bold text-[#14171C]">PIN ${activeZone.num}</span>
+          </div>
+          <h3 class="font-display text-lg font-bold text-[#14171C]">${activeZone.title}</h3>
+          <p class="text-xs text-[#4A5260] mt-1 leading-relaxed">${activeZone.desc}</p>`;
+
+        pinEls.forEach(({ zone, el }) => {
+          const isAct = activeZone && activeZone.id === zone.id;
+          const labelSpan = el.querySelector(".pin-label");
+          if (labelSpan) {
+            labelSpan.className = isAct ? "pin-label inline" : "pin-label hidden sm:inline";
+          }
+          el.className = `pointer-events-auto absolute -translate-x-1/2 -translate-y-full whitespace-nowrap flex items-center gap-1.5 ${isAct ? "px-2.5 py-1" : "px-1.5 py-1 sm:px-2.5"} rounded-full border shadow-md font-mono-tech text-[10px] font-bold transition-transform cursor-pointer ${
+            isAct ? "bg-[#D4AF37] text-white border-white scale-105 hotspot-pin z-20" : "bg-white/94 text-[#14171C] border-[#D4AF37] hover:scale-105 z-10"
+          }`;
+        });
+      }
+
+      SITE_ZONES.forEach((zone) => {
+        const el = document.createElement("button");
+        el.type = "button";
+        el.innerHTML = `<span class="w-4 h-4 rounded-full bg-[#14171C] text-[#F5D778] text-[9px] flex items-center justify-center shrink-0">${zone.num}</span><span class="pin-label hidden sm:inline">${zone.shortLabel}</span>`;
+        el.onclick = () => focusZone(zone);
+        pinsLayer.appendChild(el);
+        pinEls.push({ zone, el });
+      });
+      renderZoneUI();
+
+      container.addEventListener("pointerdown", (e) => { dragging = true; autoOrbit = false; lastX = e.clientX; lastY = e.clientY; });
+      window.addEventListener("pointerup", () => { dragging = false; });
+      window.addEventListener("pointermove", (e) => {
+        if (!dragging) return;
+        targetSpherical.theta -= (e.clientX - lastX) * 0.0065;
+        targetSpherical.phi = THREE.MathUtils.clamp(targetSpherical.phi - (e.clientY - lastY) * 0.005, 0.32, Math.PI * 0.45);
+        lastX = e.clientX; lastY = e.clientY;
+      });
+      container.addEventListener("wheel", (e) => {
+        e.preventDefault();
+        targetSpherical.radius = THREE.MathUtils.clamp(targetSpherical.radius + e.deltaY * 0.014, 7.5, 34);
+      }, { passive: false });
+
+      document.getElementById("tour-zoom-in").onclick = () => { targetSpherical.radius = THREE.MathUtils.clamp(targetSpherical.radius - 3.2, 7.5, 34); };
+      document.getElementById("tour-zoom-out").onclick = () => { targetSpherical.radius = THREE.MathUtils.clamp(targetSpherical.radius + 3.2, 7.5, 34); };
+      document.getElementById("tour-auto-orbit").onclick = (e) => {
+        autoOrbit = !autoOrbit;
+        e.currentTarget.className = `px-2.5 py-2 ${autoOrbit ? "bg-[#D4AF37]" : "bg-[#14171C]"} text-white font-mono-tech text-[10px] font-bold uppercase tracking-wider shadow-xs cursor-pointer`;
+      };
+      document.getElementById("tour-reset-cam").onclick = resetAerial;
+
+      // Two-finger Pinch-to-Zoom on Mobile Touch Devices
+      let pinchDist = 0;
+      container.addEventListener("touchstart", (e) => {
+        if (e.touches.length === 2) {
+          dragging = false;
+          pinchDist = Math.hypot(
+            e.touches[0].clientX - e.touches[1].clientX,
+            e.touches[0].clientY - e.touches[1].clientY
+          );
+        }
+      }, { passive: true });
+      container.addEventListener("touchmove", (e) => {
+        if (e.touches.length === 2 && pinchDist > 0) {
+          const newDist = Math.hypot(
+            e.touches[0].clientX - e.touches[1].clientX,
+            e.touches[0].clientY - e.touches[1].clientY
+          );
+          const delta = pinchDist - newDist;
+          pinchDist = newDist;
+          targetSpherical.radius = THREE.MathUtils.clamp(targetSpherical.radius + delta * 0.045, 7.5, 34);
+        }
+      }, { passive: true });
+
+      new ResizeObserver(() => {
+        const nw = container.clientWidth, nh = container.clientHeight;
+        if (!nw || !nh) return;
+        const asp = nw / nh;
+        camera.aspect = asp;
+        camera.fov = asp < 1.05 ? 54 : 42;
+        camera.updateProjectionMatrix();
+        renderer.setSize(nw, nh);
+        renderZoneUI();
+      }).observe(container);
+
+      const projVec = new THREE.Vector3();
+      (function animateSite() {
+        requestAnimationFrame(animateSite);
+        if (autoOrbit && !dragging) targetSpherical.theta += 0.0025;
+        spherical.radius += (targetSpherical.radius - spherical.radius) * 0.07;
+        spherical.phi += (targetSpherical.phi - spherical.phi) * 0.07;
+        spherical.theta += (targetSpherical.theta - spherical.theta) * 0.07;
+        currentLookAt.lerp(targetLookAt, 0.07);
+
+        camera.position.copy(currentLookAt).add(new THREE.Vector3().setFromSpherical(spherical));
+        camera.lookAt(currentLookAt);
+        renderer.render(scene, camera);
+
+        const cw = container.clientWidth, ch = container.clientHeight;
+        pinEls.forEach(({ zone, el }) => {
+          projVec.copy(zone.pos3D).project(camera);
+          if (projVec.z > 1) el.style.display = "none";
+          else {
+            el.style.display = "flex";
+            el.style.left = `${(projVec.x * 0.5 + 0.5) * cw}px`;
+            el.style.top = `${(-projVec.y * 0.5 + 0.5) * ch}px`;
+          }
+        });
+      })();
+    }
+
+    // =========================================================================
+    // 6. SALA AUDIOVISUAL DUAL CANVASES
+    // =========================================================================
+    function initAudiovisualCanvases() {
+      const states = { 1: false, 2: false };
+      const progress = { 1: 0, 2: 0 };
+
+      function drawCapsule(id, t) {
+        const cv = document.getElementById(`vid-canvas-${id}`);
+        if (!cv) return;
+        const ctx = cv.getContext("2d");
+        const W = cv.width, H = cv.height;
+        const grad = ctx.createLinearGradient(0, 0, W, H);
+        grad.addColorStop(0, "#FAF8F3"); grad.addColorStop(1, "#EFE8D5");
+        ctx.fillStyle = grad; ctx.fillRect(0, 0, W, H);
+
+        ctx.strokeStyle = "rgba(197, 155, 39, 0.16)";
+        for (let x = (t * 22) % 48; x < W; x += 48) { ctx.beginPath(); ctx.moveTo(x, 0); ctx.lineTo(x, H); ctx.stroke(); }
+        for (let y = 0; y < H; y += 48) { ctx.beginPath(); ctx.moveTo(0, y); ctx.lineTo(W, y); ctx.stroke(); }
+
+        ctx.save();
+        ctx.translate(W / 2, H / 2 - 14);
+        ctx.strokeStyle = "#C59B27"; ctx.lineWidth = 3;
+        ctx.beginPath(); ctx.arc(0, 0, 58 + Math.sin(t * 2) * 4, 0, Math.PI * 2); ctx.stroke();
+
+        ctx.fillStyle = "#9E7A14"; ctx.font = "700 26px Cinzel, serif"; ctx.textAlign = "center";
+        ctx.fillText("369", 0, 9);
+
+        ctx.fillStyle = "#14171C"; ctx.font = "700 20px Cinzel, serif";
+        const slides = id === 1
+          ? ["TIENDA MATRIZ SAN MARCOS JILOTZINGO", "291 UNIDADES IMPORTADAS DE EE.UU.", "CABINAS Y CORTES CON PEDIMENTO", "68 DIFERENCIALES · 36 MOTORES"]
+          : ["1 · FILTRA TU PIEZA OEM O UNIDAD MAYOR", "2 · AGREGA A TU LISTA DE PEDIDO", "3 · ENVÍA DIRECTO A VENTAS WHATSAPP", "4 · RECOGE A MINUTOS DE 3 AUTOPISTAS"];
+        ctx.fillText(slides[Math.floor((t * 0.45) % slides.length)], 0, 94);
+        ctx.restore();
+
+        const pct = (t % 12) / 12;
+        ctx.fillStyle = "#E5DEC9"; ctx.fillRect(40, H - 24, W - 80, 5);
+        ctx.fillStyle = "#C59B27"; ctx.fillRect(40, H - 24, (W - 80) * pct, 5);
+      }
+
+      drawCapsule(1, 1.2); drawCapsule(2, 2.5);
+      document.querySelectorAll(".vid-toggle-btn").forEach((btn) => {
+        btn.onclick = () => {
+          const id = Number(btn.dataset.vid);
+          states[id] = !states[id];
+          btn.style.opacity = states[id] ? "0.08" : "1";
+        };
+      });
+
+      (function loop() {
+        requestAnimationFrame(loop);
+        [1, 2].forEach((id) => { if (states[id]) { progress[id] += 0.03; drawCapsule(id, progress[id]); } });
+      })();
+    }
+
+    // =========================================================================
+    // 7. ASISTENTE TÉCNICO 369 (FULL KNOWLEDGE: OEM + 291 UNITS + 7 REAL FAQs)
+    // =========================================================================
+    const chatWin = document.getElementById("chat-window");
+    const chatMsgs = document.getElementById("chat-messages");
+    const openChatBtn = document.getElementById("open-chat-btn");
+
+    function appendBotMessage(html) {
+      const div = document.createElement("div");
+      div.className = "p-3.5 bg-white border border-[#E5DEC9] text-[#14171C] shadow-2xs space-y-2 leading-relaxed";
+      div.innerHTML = html;
+      chatMsgs.appendChild(div);
+      chatMsgs.scrollTop = chatMsgs.scrollHeight;
+    }
+
+    function appendUserMessage(text) {
+      const div = document.createElement("div");
+      div.className = "flex justify-end";
+      div.innerHTML = `<span class="inline-block max-w-[85%] px-3.5 py-2.5 btn-gold text-xs font-medium">${text}</span>`;
+      chatMsgs.appendChild(div);
+      chatMsgs.scrollTop = chatMsgs.scrollHeight;
+    }
+
+    appendBotMessage(
+      `Bienvenido a <strong>369 Tractopartes</strong> (<em>III VI IX Tractopartes, S.A. de C.V.</em>).<br>Consulta sobre nuestras <strong>291+ unidades importadas de EE.UU.</strong> (cabinas, motores, diferenciales, cortes c/pedimento), <strong>refacciones OEM</strong> (<code class="text-[#9E7A14] font-bold">4707Q</code>, <code class="text-[#9E7A14] font-bold">Cummins</code>, <code class="text-[#9E7A14] font-bold">Eaton</code>), <strong>crédito</strong> o <strong>ubicación</strong>.`
+    );
+
+    function handleAssistantQuery(raw) {
+      const val = raw.trim();
+      if (!val) return;
+      appendUserMessage(val);
+      const q = val.toLowerCase();
+
+      if (q.includes("credito") || q.includes("crédito") || q.includes("descuento")) {
+        appendBotMessage(`<strong>Sí otorgamos crédito</strong> a clientes frecuentes y descuentos preferenciales en plataformas digitales. Escríbenos al <a href="https://wa.me/5215569089177?text=Hola%20369%20Tractopartes%2C%20quisiera%20informes%20sobre%20cr%C3%A9dito%20para%20cliente%20frecuente." target="_blank" class="text-[#9E7A14] font-bold underline">WhatsApp 55 6908 9177</a> para requisitos.`);
+        return;
+      }
+
+      if (q.includes("pedimento") || q.includes("importa") || q.includes("estados unidos")) {
+        appendBotMessage(`Manejamos mercancía importada directamente de <strong>Estados Unidos</strong>, incluyendo <strong>48 cabinas y 14 cortes básicos con pedimento de importación</strong>, además de líneas económicas y equipo original OEM.`);
+        return;
+      }
+
+      if (q.includes("horario") || q.includes("ubicacion") || q.includes("donde") || q.includes("autopista") || q.includes("jilotzingo")) {
+        appendBotMessage(
+          `<strong>Tienda Matriz:</strong> Emiliano Zapata Mz. 036, San Marcos Jilotzingo, Edo. Méx.<br><strong>A minutos de:</strong> México–Pachuca, Circuito Exterior Mexiquense y Arco Norte.<br><strong>Horarios:</strong> Lun–Vie 8:30 AM – 6:00 PM | Sáb 8:30 AM – 2:00 PM.<br><a href="https://www.google.com/maps/dir/?api=1&destination=19.8655055,-99.0498467" target="_blank" class="inline-block mt-1 text-[#9E7A14] font-mono-tech font-bold underline">Trazar Ruta GPS en Maps ↗</a>`
+        );
+        return;
+      }
+
+      const matches = DATA.productos.filter((p) =>
+        p.nombre.toLowerCase().includes(q) ||
+        p.codigoOem.toLowerCase().includes(q) ||
+        p.compatibilidad.toLowerCase().includes(q) ||
+        p.categoria.toLowerCase().includes(q) ||
+        q.split(/\s+/).some((w) => w.length > 2 && (
+          p.nombre.toLowerCase().includes(w) ||
+          p.codigoOem.toLowerCase().includes(w) ||
+          p.compatibilidad.toLowerCase().includes(w) ||
+          p.categoria.toLowerCase().includes(w)
+        ))
+      );
+
+      if (matches.length > 0) {
+        const cardsHtml = matches.slice(0, 3).map((m) => `
+          <div class="p-2.5 bg-[#FAF8F3] border border-[#E5DEC9] flex items-center justify-between gap-2 mt-1.5">
+            <div class="min-w-0">
+              <p class="font-mono-tech text-[10px] text-[#9E7A14] font-bold truncate">${m.codigoOem}</p>
+              <p class="font-semibold text-[#14171C] truncate">${m.nombre}</p>
+              <p class="font-mono-tech text-[11px] font-bold text-[#14171C]">${m.precio ? fmt(m.precio) : "En patio · Cotizar"}</p>
+            </div>
+            <button type="button" onclick="window.__addToCartById('${m.id}')" class="shrink-0 px-2.5 py-1.5 btn-gold font-mono-tech text-[10px] font-bold uppercase cursor-pointer">
+              + Lista
+            </button>
+          </div>`).join("");
+        appendBotMessage(`Encontré <strong>${matches.length}</strong> opción(es) en inventario:${cardsHtml}`);
+        return;
+      }
+
+      appendBotMessage(
+        `Contamos con 291+ unidades mayores y mostrador multimarca (Kenworth, Freightliner, International, Volvo, Peterbilt, Mack, Mercedes-Benz, Isuzu). Si es pieza difícil, <strong>la buscamos por ti</strong>.<br><a href="https://wa.me/5215569089177?text=${encodeURIComponent("Hola 369 Tractopartes, busco asesoría para cotizar: " + val)}" target="_blank" class="inline-block mt-1 text-[#9E7A14] font-mono-tech font-bold underline">Cotizar "${val}" por WhatsApp →</a>`
+      );
+    }
+
+    openChatBtn.onclick = () => { chatWin.classList.remove("hidden"); chatWin.classList.add("flex"); openChatBtn.classList.add("hidden"); };
+    document.getElementById("close-chat-btn").onclick = () => { chatWin.classList.add("hidden"); chatWin.classList.remove("flex"); openChatBtn.classList.remove("hidden"); };
+    document.getElementById("chat-form").onsubmit = (e) => {
+      e.preventDefault();
+      const inp = document.getElementById("chat-input");
+      handleAssistantQuery(inp.value);
+      inp.value = "";
+    };
+    document.querySelectorAll(".chat-chip").forEach((chip) => {
+      chip.onclick = () => handleAssistantQuery(chip.dataset.q);
+    });
+
+    // Mobile Hamburger Menu Drawer
+    const mobMenuBtn = document.getElementById("mobile-menu-btn");
+    const mobMenuPanel = document.getElementById("mobile-menu-panel");
+    const mobIconOpen = document.getElementById("mobile-menu-icon-open");
+    const mobIconClose = document.getElementById("mobile-menu-icon-close");
+
+    function toggleMobileMenu(forceState) {
+      const willOpen = typeof forceState === "boolean" ? forceState : mobMenuPanel.classList.contains("hidden");
+      mobMenuPanel.classList.toggle("hidden", !willOpen);
+      mobIconOpen.classList.toggle("hidden", willOpen);
+      mobIconClose.classList.toggle("hidden", !willOpen);
+      mobMenuBtn.setAttribute("aria-expanded", String(willOpen));
+    }
+    if (mobMenuBtn) {
+      mobMenuBtn.onclick = () => toggleMobileMenu();
+      document.querySelectorAll(".mobile-nav-link").forEach((lnk) => {
+        lnk.onclick = () => toggleMobileMenu(false);
+      });
+    }
+
+    // Boot everything
+    renderHeavySummary();
+    renderTabs();
+    renderProducts();
+    renderCart();
+    initHero3D();
+    initSiteModel3D();
+    initAudiovisualCanvases();
+  </script>
+</body>
+</html>
